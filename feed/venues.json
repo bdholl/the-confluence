@@ -13,6 +13,13 @@
     "postal": "53202",
     "source": "ticketmaster"
   },
+  "Bradley Symphony Center": {
+    "street": "212 West Wisconsin Avenue",
+    "city": "Milwaukee",
+    "region": "WI",
+    "postal": "53203",
+    "source": "seatgeek"
+  },
   "Broadway Theatre Center": {
     "street": "158 N Broadway",
     "city": "Milwaukee",
@@ -203,7 +210,7 @@
     "source": "ticketmaster"
   },
   "Turner Hall Ballroom": {
-    "street": "1034 N. 4th Street",
+    "street": "1034 N 4th St.",
     "city": "Milwaukee",
     "region": "WI",
     "postal": "53203",
