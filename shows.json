@@ -1,274 +1,22 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "shows": [
-    {
-      "date": "2026-11-28",
-      "time": "12:00",
-      "title": "The R&B Cadets",
-      "support": null,
-      "venue": "Shank Hall",
-      "hood": "East Side",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/the-r-and-b-cadets-tickets/milwaukee-wisconsin-shank-hall-2026-11-28-12-pm/concert/18528597",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-r-and-b-cadets-tickets/milwaukee-wisconsin-shank-hall-2026-11-28-12-pm/concert/18528597"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0d/84/f1/0d84f1f3-30e7-b8a0-a7c4-8b9f0ce687d7/mzaf_8082988072340850407.plus.aac.p.m4a",
-        "track": "Check Your Bucket",
-        "artist": "The R&B Cadets",
-        "kind": "Rock"
-      },
-      "slug": "the-r-and-b-cadets-2026-11-28"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-11-28",
-      "time": "14:00",
-      "title": "How the Grinch Stole Christmas",
-      "support": null,
-      "venue": "Todd Wehr Theater at Marcus Center",
-      "hood": "Milwaukee",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_J3",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_J3"
-        }
-      ],
-      "times": [
-        "14:00",
-        "17:00"
-      ],
-      "slug": "how-the-grinch-stole-christmas-2026-11-28"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/bdc/f89406d0-9aa9-4034-bbe3-42d8d32f3bdc_RETINA_PORTRAIT_16_9.jpg",
-      "price": 32.39,
-      "date": "2026-11-28",
-      "time": "18:30",
-      "title": "Pete Lee",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/pete-lee-milwaukee-improv-main-room-tickets/14984973",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/pete-lee-milwaukee-improv-main-room-tickets/14984973",
-          "price": 32.39
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/pete-lee-tickets/comedy/2026-11-28-6-30-pm/18517258"
-        }
-      ],
-      "times": [
-        "18:30",
-        "21:00"
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/0e/59/d1/0e59d1cd-1e3d-4e7d-b950-bf3c15d3bbe4/mzaf_103433130420393889.plus.aac.p.m4a",
-        "track": "Work",
-        "artist": "Pete Lee",
-        "kind": "Comedy"
-      },
-      "slug": "pete-lee-2026-11-28"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "19:00",
-      "title": "Chase Petra",
-      "support": null,
-      "venue": "X-Ray Arcade",
-      "hood": "Cudahy",
-      "genre": "indie",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/chase-petra-tickets/cudahy-wisconsin-x-ray-arcade-2026-11-28-7-pm/concert/18827503",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/chase-petra-tickets/cudahy-wisconsin-x-ray-arcade-2026-11-28-7-pm/concert/18827503"
-        },
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZbq9"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/1d/82/031d82b4-eddc-6d99-7ca8-7944e907def4/mzaf_5154919214282621082.plus.aac.p.m4a",
-        "track": "Nature Vs. Nurture",
-        "artist": "Chase Petra",
-        "kind": "Alternative"
-      },
-      "slug": "chase-petra-2026-11-28"
-    },
-    {
-      "img": "https://i.ticketweb.com/i/00/13/64/14/43_Edp.jpg?v=5",
-      "price": 24.96,
-      "date": "2026-11-28",
-      "time": "20:00",
-      "title": "The Last Waltz",
-      "support": null,
-      "venue": "Shank Hall",
-      "hood": "East Side",
-      "genre": "rock",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/the-last-waltz-50th-anniversary-shank-hall-tickets/15044173",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/the-last-waltz-50th-anniversary-shank-hall-tickets/15044173",
-          "price": 24.96
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-last-waltz-tickets/milwaukee-wisconsin-shank-hall-2026-11-28-8-pm/concert/18526353"
-        }
-      ],
-      "slug": "the-last-waltz-2026-11-28"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "20:00",
-      "title": "Celebration of Tom Petty",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "other",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.pabsttheatergroup.com/events/detail/celebration-of-tom-petty-2026",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.pabsttheatergroup.com/events/detail/celebration-of-tom-petty-2026"
-        }
-      ],
-      "slug": "celebration-of-tom-petty-2026-11-28"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "20:00",
-      "title": "Sixteen Candles",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/sixteen-candles-tickets/milwaukee-wisconsin-vivarium-2026-11-28-8-pm/concert/18832137",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/sixteen-candles-tickets/milwaukee-wisconsin-vivarium-2026-11-28-8-pm/concert/18832137"
-        }
-      ],
-      "slug": "sixteen-candles-2026-11-28"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "20:00",
-      "title": "bleood",
-      "support": null,
-      "venue": "The Rave / Eagles Club",
-      "hood": "Westown",
-      "genre": "indie",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/bleood-tickets/milwaukee-wisconsin-the-rave-eagles-club-2026-11-28-8-pm/concert/18526300",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/bleood-tickets/milwaukee-wisconsin-the-rave-eagles-club-2026-11-28-8-pm/concert/18526300"
-        },
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZz40"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/9a/e6/479ae627-9825-c63c-e67c-3151af60b68e/mzaf_6893254817879351329.plus.aac.p.m4a",
-        "track": "Everyone In the World Needs Bleood",
-        "artist": "bleood",
-        "kind": "Alternative"
-      },
-      "slug": "bleood-2026-11-28"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "20:00",
-      "title": "Driveway Thriftdwellers",
-      "support": null,
-      "venue": "Turner Hall Ballroom",
-      "hood": "Westown",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/driveway-thriftdwellers-tickets/milwaukee-wisconsin-turner-hall-ballroom-2026-11-28-8-pm/concert/18762176",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/driveway-thriftdwellers-tickets/milwaukee-wisconsin-turner-hall-ballroom-2026-11-28-8-pm/concert/18762176"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/88/e2/0188e2f7-87d4-d6c4-e2d8-7239e17c0840/mzaf_5015662656034188681.plus.aac.p.m4a",
-        "track": "Dance With You",
-        "artist": "Driveway Thriftdwellers",
-        "kind": "Rock"
-      },
-      "slug": "driveway-thriftdwellers-2026-11-28"
-    },
-    {
-      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189819911%2F285524009645%2F1%2Foriginal.20260728-195518?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=cb1fbf4580a2f97e3a67e9a50377be80",
-      "date": "2026-11-28",
-      "time": "20:00",
-      "title": "Beatallica w/ Velocihamster",
-      "support": null,
-      "venue": "The Argo",
-      "hood": "Whitefish Bay",
-      "genre": "metal",
-      "ticketer": "Eventbrite",
-      "url": "https://www.eventbrite.com/e/beatallica-w-velocihamster-tickets-1995006165144",
-      "offers": [
-        {
-          "src": "Eventbrite",
-          "url": "https://www.eventbrite.com/e/beatallica-w-velocihamster-tickets-1995006165144"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/3d/ee/863dee9b-a1cb-5f8b-a6c8-b286df1129d3/mzaf_16026992690347227156.plus.aac.p.m4a",
-        "track": "I Saw Her Standing There",
-        "artist": "Beatallica",
-        "kind": "Metal"
-      },
-      "slug": "beatallica-w-velocihamster-2026-11-28"
-    },
     {
       "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
       "date": "2026-11-29",
-      "time": "13:00",
+      "time": "16:00",
       "title": "How the Grinch Stole Christmas",
       "support": null,
       "venue": "Todd Wehr Theater at Marcus Center",
       "hood": "Milwaukee",
       "genre": "comedy",
       "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_J4",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OZk",
       "offers": [
         {
           "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_J4"
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OZk"
         }
-      ],
-      "times": [
-        "13:00",
-        "16:00"
       ],
       "slug": "how-the-grinch-stole-christmas-2026-11-29"
     },
@@ -2544,6 +2292,28 @@
     {
       "date": "2026-12-18",
       "time": "19:00",
+      "title": "Shuler King",
+      "support": null,
+      "venue": "Milwaukee Improv",
+      "hood": "Brookfield",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506"
+        }
+      ],
+      "times": [
+        "19:00",
+        "21:15"
+      ],
+      "slug": "shuler-king-2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "19:00",
       "title": "Lorie Line",
       "support": null,
       "venue": "Oconomowoc Arts Center",
@@ -2564,28 +2334,6 @@
         "kind": "Easy Listening"
       },
       "slug": "lorie-line-2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:00",
-      "title": "Shuler King",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506"
-        }
-      ],
-      "times": [
-        "19:00",
-        "21:15"
-      ],
-      "slug": "shuler-king-2026-12-18"
     },
     {
       "date": "2026-12-18",
@@ -4371,7 +4119,7 @@
       "time": "18:30",
       "title": "Candlelight - Tribute to Queen and The Beatles",
       "support": null,
-      "venue": "Hilton Milwaukee",
+      "venue": "Hilton Milwaukee Parking",
       "hood": "Milwaukee",
       "genre": "other",
       "ticketer": "SeatGeek",
@@ -6795,6 +6543,24 @@
     {
       "date": "2027-02-27",
       "time": "19:00",
+      "title": "The Offering",
+      "support": null,
+      "venue": "Route 20",
+      "hood": "Sturtevant",
+      "genre": "metal",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/the-offering-route-20-tickets/15076883?REFERRAL_ID=tmfeed",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-offering-route-20-tickets/15076883?REFERRAL_ID=tmfeed"
+        }
+      ],
+      "slug": "the-offering-2027-02-27"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "19:00",
       "title": "Liquid Stranger",
       "support": "Sully, Twopercent",
       "venue": "Miramar Theatre",
@@ -6843,24 +6609,6 @@
     {
       "date": "2027-02-27",
       "time": "20:00",
-      "title": "Matt Friend",
-      "support": null,
-      "venue": "Turner Hall Ballroom",
-      "hood": "Westown",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253"
-        }
-      ],
-      "slug": "matt-friend-2027-02-27"
-    },
-    {
-      "date": "2027-02-27",
-      "time": "20:00",
       "title": "The Prince Experience",
       "support": null,
       "venue": "Pabst Theater",
@@ -6875,6 +6623,24 @@
         }
       ],
       "slug": "the-prince-experience-2027-02-27"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "20:00",
+      "title": "Matt Friend",
+      "support": null,
+      "venue": "Turner Hall Ballroom",
+      "hood": "Westown",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253"
+        }
+      ],
+      "slug": "matt-friend-2027-02-27"
     },
     {
       "date": "2027-02-27",
@@ -8735,6 +8501,30 @@
         }
       ],
       "slug": "spring-into-jazz-easter-sunday-brunch-2027-03-28"
+    },
+    {
+      "date": "2027-03-28",
+      "time": "19:00",
+      "title": "Sevendust",
+      "support": "Soil, Drift Mothership",
+      "venue": "The Rave / Eagles Club",
+      "hood": "Westown",
+      "genre": "rock",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/sevendust-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-28-7-pm/concert/18788930",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/sevendust-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-28-7-pm/concert/18788930"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/6c/c2/db6cc284-0384-38a3-0a6c-88c6ab2d9814/mzaf_9105124563116581811.plus.aac.p.m4a",
+        "track": "Denial",
+        "artist": "Sevendust",
+        "kind": "Hard Rock"
+      },
+      "slug": "sevendust-2027-03-28"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195955455%2F285524009645%2F1%2Foriginal.20261016-162659?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ede734c95ca1ce23365b56c34da8d0d7",
