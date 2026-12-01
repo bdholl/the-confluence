@@ -1,98 +1,6 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "shows": [
-    {
-      "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-11-29",
-      "time": "16:00",
-      "title": "How the Grinch Stole Christmas",
-      "support": null,
-      "venue": "Todd Wehr Theater at Marcus Center",
-      "hood": "Milwaukee",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OZk",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OZk"
-        }
-      ],
-      "slug": "how-the-grinch-stole-christmas-2026-11-29"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/bdc/f89406d0-9aa9-4034-bbe3-42d8d32f3bdc_RETINA_PORTRAIT_16_9.jpg",
-      "price": 32.39,
-      "date": "2026-11-29",
-      "time": "18:00",
-      "title": "Pete Lee",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/pete-lee-milwaukee-improv-main-room-tickets/14984963",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/pete-lee-milwaukee-improv-main-room-tickets/14984963",
-          "price": 32.39
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/pete-lee-tickets/comedy/2026-11-29-6-pm/18400879"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/0e/59/d1/0e59d1cd-1e3d-4e7d-b950-bf3c15d3bbe4/mzaf_103433130420393889.plus.aac.p.m4a",
-        "track": "Work",
-        "artist": "Pete Lee",
-        "kind": "Comedy"
-      },
-      "slug": "pete-lee-2026-11-29"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "20:00",
-      "title": "Gauri B",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/gauri-b-tickets/comedy/2026-11-29-8-pm/18526575",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/gauri-b-tickets/comedy/2026-11-29-8-pm/18526575"
-        }
-      ],
-      "slug": "gauri-b-2026-11-29"
-    },
-    {
-      "date": "2026-11-30",
-      "time": "19:00",
-      "title": "The Collingsworth Family",
-      "support": null,
-      "venue": "Fox River Christian Church",
-      "hood": "Waukesha",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/the-collingsworth-family-tickets/waukesha-wisconsin-fox-river-christian-church-2026-11-30-7-pm/concert/17977023",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-collingsworth-family-tickets/waukesha-wisconsin-fox-river-christian-church-2026-11-30-7-pm/concert/17977023"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/71/e3/4271e394-c620-3421-b2db-fc7a6d834466/mzaf_2412242221132739991.plus.aac.p.m4a",
-        "track": "Great Is His Faithfulness",
-        "artist": "The Collingsworth Family",
-        "kind": "Christian"
-      },
-      "slug": "the-collingsworth-family-2026-11-30"
-    },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197796896%2F285524009645%2F1%2Foriginal.20261111-203742?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=39109ae3f573b0c2df5f2ff9fd1e3771",
       "date": "2026-12-02",
@@ -113,27 +21,6 @@
       "slug": "made-here-the-story-u-s-manufacturing-deserves-screening-2026-12-02"
     },
     {
-      "img": "https://i.ticketweb.com/i/00/13/13/29/64_Edp.jpg?v=4",
-      "price": 32.39,
-      "date": "2026-12-02",
-      "time": "19:00",
-      "title": "Joselito the Puppet",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/joselito-the-puppet-milwaukee-improv-main-room-tickets/14421854",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/joselito-the-puppet-milwaukee-improv-main-room-tickets/14421854",
-          "price": 32.39
-        }
-      ],
-      "slug": "joselito-the-puppet-2026-12-02"
-    },
-    {
       "date": "2026-12-02",
       "time": "19:00",
       "title": "Joselito da puppet",
@@ -150,25 +37,6 @@
         }
       ],
       "slug": "joselito-da-puppet-2026-12-02"
-    },
-    {
-      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180188256%2F285524009645%2F1%2Foriginal.20260318-225034?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=91897fb4bec846e2bfe6e5558b7f15ef",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "title": "Swing Jazz Wednesdays: Troubadours of Rhythm (Free)",
-      "support": null,
-      "venue": "The Argo",
-      "hood": "Whitefish Bay",
-      "genre": "jazz",
-      "ticketer": "Eventbrite",
-      "url": "https://www.eventbrite.com/e/swing-jazz-wednesdays-troubadours-of-rhythm-free-tickets-2004096786437",
-      "offers": [
-        {
-          "src": "Eventbrite",
-          "url": "https://www.eventbrite.com/e/swing-jazz-wednesdays-troubadours-of-rhythm-free-tickets-2004096786437"
-        }
-      ],
-      "slug": "swing-jazz-wednesdays-troubadours-of-rhythm-free-2026-12-02"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195307286%2F285524009645%2F1%2Foriginal.20261007-190633?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f193a418bdf39832d08f520a3664e0e1",
@@ -290,7 +158,7 @@
     },
     {
       "img": "https://s1.ticketm.net/dam/a/a11/505822b5-bce8-4b9f-addc-e4140f16ca11_1809451_RETINA_PORTRAIT_16_9.jpg",
-      "price": 29.25,
+      "price": 34.89,
       "date": "2026-12-03",
       "time": "19:00",
       "title": "Jackyl",
@@ -304,7 +172,7 @@
         {
           "src": "Ticketmaster",
           "url": "https://www.ticketweb.com/event/jackyl-buster-daizy-route-20-tickets/14291584",
-          "price": 29.25
+          "price": 34.89
         },
         {
           "src": "SeatGeek",
@@ -398,37 +266,6 @@
       "slug": "matisyahu-2026-12-03"
     },
     {
-      "img": "https://i.ticketweb.com/i/00/12/98/84/54_Edp.jpg?v=3",
-      "price": 24.96,
-      "date": "2026-12-03",
-      "time": "20:00",
-      "title": "The Steepwater Band",
-      "support": null,
-      "venue": "Shank Hall",
-      "hood": "East Side",
-      "genre": "rock",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/the-steepwater-band-shank-hall-tickets/14273634",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/the-steepwater-band-shank-hall-tickets/14273634",
-          "price": 24.96
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-steepwater-band-tickets/milwaukee-wisconsin-shank-hall-2026-12-03-8-pm/concert/18526367"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/ba/ef/a1baefd0-b2eb-1137-1155-2c3f75248e67/mzaf_1933041773511315190.plus.aac.p.m4a",
-        "track": "High and Humble",
-        "artist": "The Steepwater Band",
-        "kind": "Rock"
-      },
-      "slug": "the-steepwater-band-2026-12-03"
-    },
-    {
       "date": "2026-12-03",
       "time": "20:00",
       "title": "The Wildwoods",
@@ -455,6 +292,30 @@
         "kind": "Alternative Folk"
       },
       "slug": "the-wildwoods-2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "20:00",
+      "title": "The Steepwater Band",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/the-steepwater-band-tickets/milwaukee-wisconsin-shank-hall-2026-12-03-8-pm/concert/18526367",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/the-steepwater-band-tickets/milwaukee-wisconsin-shank-hall-2026-12-03-8-pm/concert/18526367"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/ba/ef/a1baefd0-b2eb-1137-1155-2c3f75248e67/mzaf_1933041773511315190.plus.aac.p.m4a",
+        "track": "High and Humble",
+        "artist": "The Steepwater Band",
+        "kind": "Rock"
+      },
+      "slug": "the-steepwater-band-2026-12-03"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
@@ -936,6 +797,30 @@
     {
       "date": "2026-12-05",
       "time": "20:00",
+      "title": "Willy Porter",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/willy-porter-tickets/milwaukee-wisconsin-vivarium-2026-12-05-8-pm/concert/18832140",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/willy-porter-tickets/milwaukee-wisconsin-vivarium-2026-12-05-8-pm/concert/18832140"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/cf/4b/c8cf4bb7-664a-e854-ca7b-dff3d7d44eb7/mzaf_490455261681074214.plus.aac.p.m4a",
+        "track": "Watercolor",
+        "artist": "Willy Porter",
+        "kind": "Rock"
+      },
+      "slug": "willy-porter-2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "20:00",
       "title": "The Gringos",
       "support": "Yolk",
       "venue": "The Argo",
@@ -961,30 +846,6 @@
         "kind": "Indie Rock"
       },
       "slug": "the-gringos-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "20:00",
-      "title": "Willy Porter",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/willy-porter-tickets/milwaukee-wisconsin-vivarium-2026-12-05-8-pm/concert/18832140",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/willy-porter-tickets/milwaukee-wisconsin-vivarium-2026-12-05-8-pm/concert/18832140"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/cf/4b/c8cf4bb7-664a-e854-ca7b-dff3d7d44eb7/mzaf_490455261681074214.plus.aac.p.m4a",
-        "track": "Watercolor",
-        "artist": "Willy Porter",
-        "kind": "Rock"
-      },
-      "slug": "willy-porter-2026-12-05"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
@@ -2292,28 +2153,6 @@
     {
       "date": "2026-12-18",
       "time": "19:00",
-      "title": "Shuler King",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506"
-        }
-      ],
-      "times": [
-        "19:00",
-        "21:15"
-      ],
-      "slug": "shuler-king-2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:00",
       "title": "Lorie Line",
       "support": null,
       "venue": "Oconomowoc Arts Center",
@@ -2334,6 +2173,28 @@
         "kind": "Easy Listening"
       },
       "slug": "lorie-line-2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "19:00",
+      "title": "Shuler King",
+      "support": null,
+      "venue": "Milwaukee Improv",
+      "hood": "Brookfield",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506"
+        }
+      ],
+      "times": [
+        "19:00",
+        "21:15"
+      ],
+      "slug": "shuler-king-2026-12-18"
     },
     {
       "date": "2026-12-18",
@@ -3119,30 +2980,6 @@
     {
       "date": "2026-12-31",
       "time": "21:00",
-      "title": "Spafford",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/spafford-tickets/milwaukee-wisconsin-vivarium-2026-12-31-9-pm/concert/18526578",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/spafford-tickets/milwaukee-wisconsin-vivarium-2026-12-31-9-pm/concert/18526578"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/b8/a0/76b8a01d-463b-ce18-3f7a-58a08d34d898/mzaf_13382820782255863293.plus.aac.p.m4a",
-        "track": "Leave the Light On",
-        "artist": "Spafford",
-        "kind": "Rock"
-      },
-      "slug": "spafford-2026-12-31"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "21:00",
       "title": "Artifakts",
       "support": null,
       "venue": "Miramar Theatre",
@@ -3163,6 +3000,30 @@
         "kind": "Electronic"
       },
       "slug": "artifakts-2026-12-31"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "21:00",
+      "title": "Spafford",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/spafford-tickets/milwaukee-wisconsin-vivarium-2026-12-31-9-pm/concert/18526578",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/spafford-tickets/milwaukee-wisconsin-vivarium-2026-12-31-9-pm/concert/18526578"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/b8/a0/76b8a01d-463b-ce18-3f7a-58a08d34d898/mzaf_13382820782255863293.plus.aac.p.m4a",
+        "track": "Leave the Light On",
+        "artist": "Spafford",
+        "kind": "Rock"
+      },
+      "slug": "spafford-2026-12-31"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196894020%2F285524009645%2F1%2Foriginal.20261029-224235?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=45f434a8603646bd057b0003ed8a57cf",
@@ -5446,24 +5307,6 @@
     {
       "date": "2027-02-12",
       "time": "19:30",
-      "title": "Aries Spears",
-      "support": null,
-      "venue": "Landmark Credit Union Live",
-      "hood": "Milwaukee",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098"
-        }
-      ],
-      "slug": "aries-spears-2027-02-12"
-    },
-    {
-      "date": "2027-02-12",
-      "time": "19:30",
       "title": "Jay Leno",
       "support": null,
       "venue": "Pabst Theater",
@@ -5478,6 +5321,24 @@
         }
       ],
       "slug": "jay-leno-2027-02-12"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "19:30",
+      "title": "Aries Spears",
+      "support": null,
+      "venue": "Landmark Credit Union Live",
+      "hood": "Milwaukee",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098"
+        }
+      ],
+      "slug": "aries-spears-2027-02-12"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/68d/19b97376-00f9-46dc-953e-47d5823d268d_RETINA_PORTRAIT_16_9.jpg",
@@ -5650,6 +5511,24 @@
     {
       "date": "2027-02-13",
       "time": "20:00",
+      "title": "After The Love Has Gone 2",
+      "support": null,
+      "venue": "Pabst Theater",
+      "hood": "Downtown",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289"
+        }
+      ],
+      "slug": "after-the-love-has-gone-2-2027-02-13"
+    },
+    {
+      "date": "2027-02-13",
+      "time": "20:00",
       "title": "Jump - Van Halen Experience",
       "support": null,
       "venue": "The Argo",
@@ -5683,24 +5562,6 @@
         }
       ],
       "slug": "jump-america-s-van-halen-experience-2027-02-13"
-    },
-    {
-      "date": "2027-02-13",
-      "time": "20:00",
-      "title": "After The Love Has Gone 2",
-      "support": null,
-      "venue": "Pabst Theater",
-      "hood": "Downtown",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289"
-        }
-      ],
-      "slug": "after-the-love-has-gone-2-2027-02-13"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/331/59b2e836-bf9a-486b-8070-3812381e3331_RETINA_PORTRAIT_16_9.jpg",
@@ -7014,6 +6875,31 @@
         "kind": "Metal"
       },
       "slug": "nervosa-2027-03-06"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/2f2/989053dd-ef1e-469f-b432-04d1956d62f2_RETINA_PORTRAIT_16_9.jpg",
+      "date": "2027-03-06",
+      "time": "20:00",
+      "title": "Tamar Braxton",
+      "support": null,
+      "venue": "Landmark Credit Union Live",
+      "hood": "Milwaukee",
+      "genre": "rnb",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/tamar-braxton-an-intimate-evening-with-milwaukee-wisconsin-03-06-2027/event/07006574A1D94AD4",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/tamar-braxton-an-intimate-evening-with-milwaukee-wisconsin-03-06-2027/event/07006574A1D94AD4"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/50/53/8b5053d8-9905-58f6-fb14-4dbd0aec1c88/mzaf_6782368573139765733.plus.aac.p.m4a",
+        "track": "All the Way Home",
+        "artist": "Tamar Braxton",
+        "kind": "R&B/Soul"
+      },
+      "slug": "tamar-braxton-2027-03-06"
     },
     {
       "img": "https://i.ticketweb.com/i/00/13/12/92/44_Edp.jpg?v=3",
@@ -8453,6 +8339,33 @@
       "slug": "narrow-head-2027-03-27"
     },
     {
+      "img": "https://i.ticketweb.com/i/00/12/98/84/54_Edp.jpg?v=4",
+      "price": 24.96,
+      "date": "2027-03-27",
+      "time": "20:00",
+      "title": "The Steepwater Band",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/the-steepwater-band-shank-hall-tickets/14273634",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-steepwater-band-shank-hall-tickets/14273634",
+          "price": 24.96
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/ba/ef/a1baefd0-b2eb-1137-1155-2c3f75248e67/mzaf_1933041773511315190.plus.aac.p.m4a",
+        "track": "High and Humble",
+        "artist": "The Steepwater Band",
+        "kind": "Rock"
+      },
+      "slug": "the-steepwater-band-2027-03-27"
+    },
+    {
       "img": "https://s1.ticketm.net/dam/a/622/442965e5-b6e1-4650-88f2-9107cb74b622_RETINA_PORTRAIT_16_9.jpg",
       "date": "2027-03-27",
       "time": "20:30",
@@ -8527,9 +8440,8 @@
       "slug": "sevendust-2027-03-28"
     },
     {
-      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195955455%2F285524009645%2F1%2Foriginal.20261016-162659?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ede734c95ca1ce23365b56c34da8d0d7",
       "date": "2027-03-30",
-      "time": "19:30",
+      "time": "19:00",
       "title": "Jack & Jack",
       "support": null,
       "venue": "The Argo",
@@ -8541,8 +8453,13 @@
         {
           "src": "Eventbrite",
           "url": "https://www.eventbrite.com/e/jack-jack-tickets-2003466875356"
+        },
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/jack-jack-tickets/whitefish-bay-wisconsin-the-argo-2027-03-30-7-pm/concert/18706063"
         }
       ],
+      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195955455%2F285524009645%2F1%2Foriginal.20261016-162659?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ede734c95ca1ce23365b56c34da8d0d7",
       "preview": {
         "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/72/eb/5d72eb08-f0af-faed-a307-f0349f93f396/mzaf_10730793363364820441.plus.aac.p.m4a",
         "track": "Flights",
@@ -8575,6 +8492,31 @@
         "kind": "Pop"
       },
       "slug": "76th-street-2027-04-09"
+    },
+    {
+      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198281340%2F285524009645%2F1%2Foriginal.20261118-223326?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=61ba55a61a7f9515fb4d37e2853b8dc9",
+      "date": "2027-04-09",
+      "time": "20:00",
+      "title": "Chicken Wire Empire",
+      "support": null,
+      "venue": "The Argo",
+      "hood": "Whitefish Bay",
+      "genre": "country",
+      "ticketer": "Eventbrite",
+      "url": "https://www.eventbrite.com/e/chicken-wire-empire-tickets-2004725283288",
+      "offers": [
+        {
+          "src": "Eventbrite",
+          "url": "https://www.eventbrite.com/e/chicken-wire-empire-tickets-2004725283288"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2c/cf/a4/2ccfa40f-ea54-44af-cf5a-309dc2807951/mzaf_15773356795556192400.plus.aac.p.m4a",
+        "track": "Going Down the Road Feeling Bad",
+        "artist": "Chicken Wire Empire",
+        "kind": "Country"
+      },
+      "slug": "chicken-wire-empire-2027-04-09"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197451287%2F285524009645%2F1%2Foriginal.20261106-192213?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f27c39c188172d5b130d821f3e99d00b",
