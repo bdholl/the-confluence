@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "shows": [
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197796896%2F285524009645%2F1%2Foriginal.20261111-203742?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=39109ae3f573b0c2df5f2ff9fd1e3771",
@@ -2429,7 +2429,7 @@
       "slug": "how-the-grinch-stole-christmas-2026-12-20"
     },
     {
-      "img": "https://i.ticketweb.com/i/00/13/14/96/94_Edp.jpg?v=6",
+      "img": "https://i.ticketweb.com/i/00/13/14/96/94_Edp.jpg?v=7",
       "price": 20.82,
       "date": "2026-12-20",
       "time": "13:00",
@@ -3132,6 +3132,29 @@
       "slug": "greg-warren-2027-01-02"
     },
     {
+      "img": "https://i.ticketweb.com/i/00/13/67/77/13_Edp.jpg?v=3",
+      "status": "offsale",
+      "onsale": "2026-12-04T16:00:00Z",
+      "price": 16.21,
+      "date": "2027-01-02",
+      "time": "20:00",
+      "title": "Candy Cigarette / Nothing of Consequence / Fakeout",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/candy-cigarette-nothing-of-shank-hall-tickets/15083333",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/candy-cigarette-nothing-of-shank-hall-tickets/15083333",
+          "price": 16.21
+        }
+      ],
+      "slug": "candy-cigarette-nothing-of-consequence-fakeout-2027-01-02"
+    },
+    {
       "img": "https://s1.ticketm.net/dam/a/dc6/9d2f5a7e-7063-4c5d-8c40-0fb78c972dc6_RETINA_PORTRAIT_16_9.jpg",
       "price": 26.22,
       "date": "2027-01-08",
@@ -3651,6 +3674,35 @@
         "kind": "Standup Comedy"
       },
       "slug": "preacher-lawson-2027-01-17"
+    },
+    {
+      "img": "https://i.ticketweb.com/i/00/13/67/70/13_Edp.jpg?v=3",
+      "status": "offsale",
+      "onsale": "2026-12-02T16:00:00Z",
+      "price": 30.37,
+      "date": "2027-01-17",
+      "time": "19:00",
+      "title": "Adrienne Iapalucci",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "other",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/adrienne-iapalucci-shank-hall-tickets/15082643",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/adrienne-iapalucci-shank-hall-tickets/15082643",
+          "price": 30.37
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/aa/72/65/aa726556-2348-c491-7e07-28fbcead6fc1/mzaf_10394027527898799454.plus.aac.p.m4a",
+        "track": "Intro",
+        "artist": "Adrienne Iapalucci",
+        "kind": "Comedy"
+      },
+      "slug": "adrienne-iapalucci-2027-01-17"
     },
     {
       "date": "2027-01-17",
@@ -5406,6 +5458,35 @@
       "slug": "minnesota-2027-02-12"
     },
     {
+      "img": "https://i.ticketweb.com/i/00/13/67/77/43_Edp.jpg?v=3",
+      "status": "offsale",
+      "onsale": "2026-12-04T16:00:00Z",
+      "price": 30.37,
+      "date": "2027-02-13",
+      "time": "18:00",
+      "title": "The R&B Cadets",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "rnb",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/the-rb-cadets-shank-hall-tickets/15083343",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-rb-cadets-shank-hall-tickets/15083343",
+          "price": 30.37
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0d/84/f1/0d84f1f3-30e7-b8a0-a7c4-8b9f0ce687d7/mzaf_8082988072340850407.plus.aac.p.m4a",
+        "track": "Check Your Bucket",
+        "artist": "The R&B Cadets",
+        "kind": "Rock"
+      },
+      "slug": "the-r-and-b-cadets-2027-02-13"
+    },
+    {
       "date": "2027-02-13",
       "time": "18:00",
       "title": "Whiplash/Chained Up Alice",
@@ -6468,22 +6549,27 @@
       "slug": "andrew-mcmahon-2027-02-27"
     },
     {
+      "img": "https://i.ticketweb.com/i/00/13/67/73/63_Edp.jpg?v=3",
+      "status": "offsale",
+      "onsale": "2026-12-04T16:00:00Z",
+      "price": 24.96,
       "date": "2027-02-27",
       "time": "20:00",
-      "title": "The Prince Experience",
+      "title": "Terrapin Flyer",
       "support": null,
-      "venue": "Pabst Theater",
-      "hood": "Downtown",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/the-prince-experience-tickets/milwaukee-wisconsin-pabst-theater-2027-02-27-8-pm/concert/18876266",
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/terrapin-flyer-shank-hall-tickets/15082983",
       "offers": [
         {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-prince-experience-tickets/milwaukee-wisconsin-pabst-theater-2027-02-27-8-pm/concert/18876266"
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/terrapin-flyer-shank-hall-tickets/15082983",
+          "price": 24.96
         }
       ],
-      "slug": "the-prince-experience-2027-02-27"
+      "slug": "terrapin-flyer-2027-02-27"
     },
     {
       "date": "2027-02-27",
@@ -6502,6 +6588,24 @@
         }
       ],
       "slug": "matt-friend-2027-02-27"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "20:00",
+      "title": "The Prince Experience",
+      "support": null,
+      "venue": "Pabst Theater",
+      "hood": "Downtown",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/the-prince-experience-tickets/milwaukee-wisconsin-pabst-theater-2027-02-27-8-pm/concert/18876266",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/the-prince-experience-tickets/milwaukee-wisconsin-pabst-theater-2027-02-27-8-pm/concert/18876266"
+        }
+      ],
+      "slug": "the-prince-experience-2027-02-27"
     },
     {
       "date": "2027-02-27",
@@ -6604,6 +6708,35 @@
         "kind": "Rock"
       },
       "slug": "mike-viola-2027-02-28"
+    },
+    {
+      "img": "https://i.ticketweb.com/i/00/13/67/81/03_Edp.jpg?v=3",
+      "status": "offsale",
+      "onsale": "2026-12-04T16:00:00Z",
+      "price": 35.78,
+      "date": "2027-03-01",
+      "time": "19:30",
+      "title": "Trapt",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/trapt-shank-hall-tickets/15083633",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/trapt-shank-hall-tickets/15083633",
+          "price": 35.78
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/c3/55/4bc35561-b4cd-d2c3-93a3-51e1d0cf8b72/mzaf_13329301107422584415.plus.aac.p.m4a",
+        "track": "Headstrong",
+        "artist": "Trapt",
+        "kind": "Hard Rock"
+      },
+      "slug": "trapt-2027-03-01"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/c7c/abcff54a-2554-4f27-b7ce-539e34d50c7c_RETINA_PORTRAIT_16_9.jpg",
@@ -6891,6 +7024,10 @@
         {
           "src": "Ticketmaster",
           "url": "https://www.ticketmaster.com/tamar-braxton-an-intimate-evening-with-milwaukee-wisconsin-03-06-2027/event/07006574A1D94AD4"
+        },
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/tamar-braxton-tickets/comedy/2027-03-06-8-pm/18997984"
         }
       ],
       "preview": {
@@ -7037,11 +7174,11 @@
       "hood": "Downtown",
       "genre": "rock",
       "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/zach-williams-tickets/milwaukee-wisconsin-riverside-theater-milwaukee-2027-03-11-7-pm/concert/18727269",
+      "url": "https://seatgeek.com/zach-williams-tickets/milwaukee-wisconsin-riverside-theater-milwaukee-2027-03-11-7-pm/concert/18797639",
       "offers": [
         {
           "src": "SeatGeek",
-          "url": "https://seatgeek.com/zach-williams-tickets/milwaukee-wisconsin-riverside-theater-milwaukee-2027-03-11-7-pm/concert/18727269"
+          "url": "https://seatgeek.com/zach-williams-tickets/milwaukee-wisconsin-riverside-theater-milwaukee-2027-03-11-7-pm/concert/18797639"
         },
         {
           "src": "Ticketmaster",
@@ -7255,7 +7392,7 @@
       "date": "2027-03-13",
       "time": "19:00",
       "title": "The Plot In You",
-      "support": null,
+      "support": "The Devil Wears Prada, 156/Silence",
       "venue": "The Rave / Eagles Club",
       "hood": "Westown",
       "genre": "rock",
@@ -8024,6 +8161,35 @@
         "kind": "Metal"
       },
       "slug": "the-funeral-portrait-2027-03-25"
+    },
+    {
+      "img": "https://i.ticketweb.com/i/00/13/67/87/83_Edp.jpg?v=3",
+      "status": "offsale",
+      "onsale": "2026-12-04T16:00:00Z",
+      "price": 35.78,
+      "date": "2027-03-25",
+      "time": "19:30",
+      "title": "Moonshine Bandits",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "hiphop",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/moonshine-bandits-shank-hall-tickets/15084223",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/moonshine-bandits-shank-hall-tickets/15084223",
+          "price": 35.78
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/fa/c8/1cfac8d0-fb77-f501-c477-f1f4df310735/mzaf_220535421287714499.plus.aac.p.m4a",
+        "track": "Throwdown (feat. The Lacs)",
+        "artist": "Moonshine Bandits",
+        "kind": "Country"
+      },
+      "slug": "moonshine-bandits-2027-03-25"
     },
     {
       "img": "https://i.ticketweb.com/i/00/13/04/90/34_Edp.jpg?v=4",
