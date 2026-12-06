@@ -1,291 +1,6 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "shows": [
-    {
-      "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "title": "How the Grinch Stole Christmas",
-      "support": null,
-      "venue": "Todd Wehr Theater at Marcus Center",
-      "hood": "Milwaukee",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70Oo_",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70Oo_"
-        }
-      ],
-      "slug": "how-the-grinch-stole-christmas-2026-12-05"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/0f4/aaacb28b-0c87-40f2-b745-e2480e2a60f4_RETINA_PORTRAIT_16_9.jpg",
-      "status": "offsale",
-      "date": "2026-12-05",
-      "time": "18:30",
-      "title": "Nonpoint",
-      "support": null,
-      "venue": "Route 20",
-      "hood": "Sturtevant",
-      "genre": "rock",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/nonpoint-route-20-tickets/14402324?REFERRAL_ID=tmfeed",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/nonpoint-route-20-tickets/14402324?REFERRAL_ID=tmfeed"
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/nonpoint-tickets/sturtevant-wisconsin-route-20-outhouse-2026-12-05-6-30-pm/concert/18724403"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d2/73/ed/d273edbb-cb86-57e8-2088-67c6aeb6f57e/mzaf_15055896556534388682.plus.aac.p.m4a",
-        "track": "Bullet With a Name",
-        "artist": "Nonpoint",
-        "kind": "Rock"
-      },
-      "slug": "nonpoint-2026-12-05"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/61e/6a3c4cc4-f3e5-4106-bf6a-8a7833cd061e_RETINA_PORTRAIT_16_9.jpg",
-      "price": 32.39,
-      "date": "2026-12-05",
-      "time": "18:30",
-      "title": "Jessica Kirson",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/jessica-kirson-milwaukee-improv-main-room-tickets/14224674",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/jessica-kirson-milwaukee-improv-main-room-tickets/14224674",
-          "price": 32.39
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/jessica-kirson-tickets/comedy/2026-12-05-6-30-pm/18830295"
-        }
-      ],
-      "times": [
-        "18:30",
-        "21:00"
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/ed/dd/47eddde8-9469-3db2-7c0e-3e58a5507218/mzaf_2551385961778985957.plus.aac.p.m4a",
-        "track": "Jessica Kirson Pranks Chris Distefano (feat. Chris Distefano)",
-        "artist": "Jessica Kirson",
-        "kind": "Comedy"
-      },
-      "slug": "jessica-kirson-2026-12-05"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/94e/71d2d312-a03a-4fa5-af29-0f81e81bc94e_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-05",
-      "time": "19:00",
-      "title": "TRSH",
-      "support": null,
-      "venue": "X-Ray Arcade",
-      "hood": "Cudahy",
-      "genre": "indie",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/trsh-tickets/cudahy-wisconsin-x-ray-arcade-2026-12-05-7-pm/concert/18827504",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/trsh-tickets/cudahy-wisconsin-x-ray-arcade-2026-12-05-7-pm/concert/18827504"
-        },
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZx3F"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/15/79/bc157909-b0f8-5c9f-5def-48eb9bb7c74c/mzaf_14323703608419931004.plus.aac.p.m4a",
-        "track": "Dusty",
-        "artist": "TRSH",
-        "kind": "Alternative"
-      },
-      "slug": "trsh-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "19:00",
-      "title": "Mike Cooley",
-      "support": null,
-      "venue": "Cactus Club",
-      "hood": "Bay View",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/mike-cooley-tickets/milwaukee-wisconsin-cactus-club-2026-12-05-7-pm/concert/18694341",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/mike-cooley-tickets/milwaukee-wisconsin-cactus-club-2026-12-05-7-pm/concert/18694341"
-        }
-      ],
-      "slug": "mike-cooley-2026-12-05"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/5e4/89593bbf-0a48-4be1-95a4-8ffba46375e4_1065341_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "title": "Harry Potter and the Chamber of Secrets™ in Concert",
-      "support": "Milwaukee Symphony Orchestra",
-      "venue": "Riverside Theater",
-      "hood": "Downtown",
-      "genre": "other",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OaxK",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7OaxK"
-        }
-      ],
-      "slug": "harry-potter-and-the-chamber-of-secrets-in-concert-2026-12-05"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/c7c/a5850082-2957-4070-b09b-e17a97333c7c_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "title": "Anthony Gomes",
-      "support": null,
-      "venue": "Shank Hall",
-      "hood": "East Side",
-      "genre": "blues",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/anthony-gomes-tickets/milwaukee-wisconsin-shank-hall-2026-12-05-8-pm/concert/18587601",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/anthony-gomes-tickets/milwaukee-wisconsin-shank-hall-2026-12-05-8-pm/concert/18587601"
-        },
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv40w"
-        }
-      ],
-      "price": 40.93,
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/dc/85/cadc858f-af8b-ae50-d12a-abf1d44fa748/mzaf_10493272780024888049.plus.aac.p.m4a",
-        "track": "The Whiskey Made Me Do It",
-        "artist": "Anthony Gomes",
-        "kind": "Blues"
-      },
-      "slug": "anthony-gomes-2026-12-05"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/22c/db614233-f5b7-415a-a438-7f5f95fc122c_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-05",
-      "time": "20:00",
-      "title": "Excision",
-      "support": "Space Laces, Cyclops, AlienPark, Pretty Sweet",
-      "venue": "The Rave / Eagles Club",
-      "hood": "Westown",
-      "genre": "electronic",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/excision-tickets/milwaukee-wisconsin-the-rave-eagles-club-2026-12-05-8-pm/concert/18526301",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/excision-tickets/milwaukee-wisconsin-the-rave-eagles-club-2026-12-05-8-pm/concert/18526301"
-        },
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAekpF"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/b8/9f/a0b89fec-f956-980d-4218-7c835892c457/mzaf_2983095242652015599.plus.aac.p.m4a",
-        "track": "Throwin' Elbows (feat. Space Laces)",
-        "artist": "Excision",
-        "kind": "Dance"
-      },
-      "slug": "excision-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "20:00",
-      "title": "Willy Porter",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/willy-porter-tickets/milwaukee-wisconsin-vivarium-2026-12-05-8-pm/concert/18832140",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/willy-porter-tickets/milwaukee-wisconsin-vivarium-2026-12-05-8-pm/concert/18832140"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/cf/4b/c8cf4bb7-664a-e854-ca7b-dff3d7d44eb7/mzaf_490455261681074214.plus.aac.p.m4a",
-        "track": "Watercolor",
-        "artist": "Willy Porter",
-        "kind": "Rock"
-      },
-      "slug": "willy-porter-2026-12-05"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "20:00",
-      "title": "The Gringos",
-      "support": "Yolk",
-      "venue": "The Argo",
-      "hood": "Whitefish Bay",
-      "genre": "indie",
-      "ticketer": "Eventbrite",
-      "url": "https://www.eventbrite.com/e/the-gringos-w-yolk-tickets-1992178379160",
-      "offers": [
-        {
-          "src": "Eventbrite",
-          "url": "https://www.eventbrite.com/e/the-gringos-w-yolk-tickets-1992178379160"
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-gringos-tickets/whitefish-bay-wisconsin-the-argo-2026-12-05-8-pm/concert/18835449"
-        }
-      ],
-      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196315389%2F2971726526301%2F1%2Foriginal.20261021-210911?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=141e5c8aa2441862c667def30da90f2a",
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/9b/2e/b29b2ed9-78e0-995a-72d2-1ef54ff50598/mzaf_1768713493778426230.plus.aac.p.m4a",
-        "track": "Fading",
-        "artist": "The Gringos",
-        "kind": "Indie Rock"
-      },
-      "slug": "the-gringos-2026-12-05"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-06",
-      "time": "13:00",
-      "title": "How the Grinch Stole Christmas",
-      "support": null,
-      "venue": "Todd Wehr Theater at Marcus Center",
-      "hood": "Milwaukee",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_Jf",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_Jf"
-        }
-      ],
-      "times": [
-        "13:00",
-        "16:00"
-      ],
-      "slug": "how-the-grinch-stole-christmas-2026-12-06"
-    },
     {
       "img": "https://s1.ticketm.net/dam/a/5e4/89593bbf-0a48-4be1-95a4-8ffba46375e4_1065341_RETINA_PORTRAIT_16_9.jpg",
       "date": "2026-12-06",
@@ -334,6 +49,25 @@
       "slug": "mannheim-steamroller-2026-12-06"
     },
     {
+      "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
+      "date": "2026-12-06",
+      "time": "16:00",
+      "title": "How the Grinch Stole Christmas",
+      "support": null,
+      "venue": "Todd Wehr Theater at Marcus Center",
+      "hood": "Milwaukee",
+      "genre": "comedy",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OZv",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70OZv"
+        }
+      ],
+      "slug": "how-the-grinch-stole-christmas-2026-12-06"
+    },
+    {
       "img": "https://s1.ticketm.net/dam/a/105/876b05f1-4d80-4bf4-a580-039ed72f5105_RETINA_PORTRAIT_16_9.jpg",
       "price": 32.39,
       "date": "2026-12-06",
@@ -363,7 +97,7 @@
       "time": "18:30",
       "title": "Candlelight - Tribute to Queen and The Beatles",
       "support": null,
-      "venue": "Hilton Milwaukee Parking",
+      "venue": "Hilton Milwaukee",
       "hood": "Milwaukee",
       "genre": "other",
       "ticketer": "SeatGeek",
@@ -1629,6 +1363,28 @@
     {
       "date": "2026-12-18",
       "time": "19:00",
+      "title": "Shuler King",
+      "support": null,
+      "venue": "Milwaukee Improv",
+      "hood": "Brookfield",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506"
+        }
+      ],
+      "times": [
+        "19:00",
+        "21:15"
+      ],
+      "slug": "shuler-king-2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "19:00",
       "title": "Lorie Line",
       "support": null,
       "venue": "Oconomowoc Arts Center",
@@ -1649,28 +1405,6 @@
         "kind": "Easy Listening"
       },
       "slug": "lorie-line-2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:00",
-      "title": "Shuler King",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506"
-        }
-      ],
-      "times": [
-        "19:00",
-        "21:15"
-      ],
-      "slug": "shuler-king-2026-12-18"
     },
     {
       "date": "2026-12-18",
@@ -1948,6 +1682,24 @@
         "kind": "Folk"
       },
       "slug": "the-local-honeys-2026-12-20"
+    },
+    {
+      "date": "2026-12-20",
+      "time": "20:00",
+      "title": "Windham Hill Winter Solstice",
+      "support": null,
+      "venue": "Falcon Bowl",
+      "hood": "Milwaukee",
+      "genre": "festival",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/windham-hill-winter-solstice-tickets/milwaukee-wisconsin-falcon-bowl-2026-12-20-8-pm/music-festival/19020749",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/windham-hill-winter-solstice-tickets/milwaukee-wisconsin-falcon-bowl-2026-12-20-8-pm/music-festival/19020749"
+        }
+      ],
+      "slug": "windham-hill-winter-solstice-2026-12-20"
     },
     {
       "img": "https://i.ticketweb.com/i/00/12/93/41/04_Edp.jpg?v=7",
@@ -3408,6 +3160,27 @@
       "slug": "russell-peters-2027-01-22"
     },
     {
+      "img": "https://i.ticketweb.com/i/00/13/68/80/43_Edp.jpg?v=3",
+      "price": 30.37,
+      "date": "2027-01-22",
+      "time": "20:00",
+      "title": "Paul Cebar Tomorrow Sound ",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "rnb",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/paul-cebar-tomorrow-sound-shank-hall-tickets/15093103",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/paul-cebar-tomorrow-sound-shank-hall-tickets/15093103",
+          "price": 30.37
+        }
+      ],
+      "slug": "paul-cebar-tomorrow-sound-2027-01-22"
+    },
+    {
       "date": "2027-01-22",
       "time": "20:00",
       "title": "Jess Williamson",
@@ -3579,7 +3352,7 @@
       "time": "18:30",
       "title": "Candlelight - Tribute to Queen and The Beatles",
       "support": null,
-      "venue": "Hilton Milwaukee Parking",
+      "venue": "Hilton Milwaukee",
       "hood": "Milwaukee",
       "genre": "other",
       "ticketer": "SeatGeek",
@@ -3951,6 +3724,24 @@
     {
       "date": "2027-01-29",
       "time": "20:00",
+      "title": "Babytron",
+      "support": null,
+      "venue": "The Rave / Eagles Club",
+      "hood": "Westown",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/babytron-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-29-8-pm/concert/18865243",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/babytron-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-29-8-pm/concert/18865243"
+        }
+      ],
+      "slug": "babytron-2027-01-29"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "20:00",
       "title": "GGGAMESSS",
       "support": null,
       "venue": "Falcon Bowl",
@@ -3971,24 +3762,6 @@
         "kind": "Alternative"
       },
       "slug": "gggamesss-2027-01-29"
-    },
-    {
-      "date": "2027-01-29",
-      "time": "20:00",
-      "title": "Babytron",
-      "support": null,
-      "venue": "The Rave / Eagles Club",
-      "hood": "Westown",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/babytron-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-29-8-pm/concert/18865243",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/babytron-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-29-8-pm/concert/18865243"
-        }
-      ],
-      "slug": "babytron-2027-01-29"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195795123%2F285524009645%2F1%2Foriginal.20261014-164303?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=62d6f53347f23aeb26d5ef4069efd8ac",
@@ -4029,7 +3802,7 @@
       "slug": "alash-tuvan-throat-singers-2027-01-29"
     },
     {
-      "img": "https://i.ticketweb.com/i/00/13/67/15/93_Edp.jpg?v=2",
+      "img": "https://i.ticketweb.com/i/00/13/67/15/93_Edp.jpg?v=4",
       "price": 38.67,
       "date": "2027-01-30",
       "time": "18:30",
@@ -4165,6 +3938,24 @@
         "kind": "Rap"
       },
       "slug": "bone-thugs-n-harmony-2027-01-30"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "20:30",
+      "title": "TRL Dance Party",
+      "support": null,
+      "venue": "The Rave / Eagles Club",
+      "hood": "Westown",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/trl-dance-party-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-30-8-30-pm/concert/18865241",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/trl-dance-party-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-30-8-30-pm/concert/18865241"
+        }
+      ],
+      "slug": "trl-dance-party-2027-01-30"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/8b9/e5a81b39-6f6c-4aa6-b955-097e809a68b9_RETINA_PORTRAIT_16_9.jpg",
@@ -6356,42 +6147,6 @@
     {
       "date": "2027-02-27",
       "time": "20:00",
-      "title": "Matt Friend",
-      "support": null,
-      "venue": "Turner Hall Ballroom",
-      "hood": "Westown",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253"
-        }
-      ],
-      "slug": "matt-friend-2027-02-27"
-    },
-    {
-      "date": "2027-02-27",
-      "time": "20:00",
-      "title": "The Prince Experience",
-      "support": null,
-      "venue": "Pabst Theater",
-      "hood": "Downtown",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/the-prince-experience-tickets/milwaukee-wisconsin-pabst-theater-2027-02-27-8-pm/concert/18876266",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-prince-experience-tickets/milwaukee-wisconsin-pabst-theater-2027-02-27-8-pm/concert/18876266"
-        }
-      ],
-      "slug": "the-prince-experience-2027-02-27"
-    },
-    {
-      "date": "2027-02-27",
-      "time": "20:00",
       "title": "Corduroy Cadets",
       "support": null,
       "venue": "The Argo",
@@ -6417,6 +6172,24 @@
         "kind": "Country"
       },
       "slug": "corduroy-cadets-2027-02-27"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "20:00",
+      "title": "Matt Friend",
+      "support": null,
+      "venue": "Turner Hall Ballroom",
+      "hood": "Westown",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253"
+        }
+      ],
+      "slug": "matt-friend-2027-02-27"
     },
     {
       "img": "https://i.ticketweb.com/i/00/12/97/07/24_Edp.jpg?v=6",
@@ -6490,6 +6263,30 @@
         "kind": "Electronic"
       },
       "slug": "liquid-stranger-2027-02-28"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "20:00",
+      "title": "Firewind",
+      "support": null,
+      "venue": "Falcon Bowl",
+      "hood": "Milwaukee",
+      "genre": "metal",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/firewind-tickets/milwaukee-wisconsin-falcon-bowl-2027-02-28-8-pm/concert/19020751",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/firewind-tickets/milwaukee-wisconsin-falcon-bowl-2027-02-28-8-pm/concert/19020751"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/0f/54/f80f5478-352b-c396-0288-4a902eb2c30a/mzaf_16034283371641151449.plus.aac.p.m4a",
+        "track": "Maniac",
+        "artist": "Firewind",
+        "kind": "Metal"
+      },
+      "slug": "firewind-2027-02-28"
     },
     {
       "img": "https://i.ticketweb.com/i/00/13/67/81/03_Edp.jpg?v=3",
@@ -7881,30 +7678,6 @@
     {
       "date": "2027-03-20",
       "time": "20:00",
-      "title": "Sammy Rae & The Friends",
-      "support": null,
-      "venue": "Turner Hall Ballroom",
-      "hood": "Westown",
-      "genre": "pop",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/sammy-rae-the-friends-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-03-20-8-pm/concert/18793264",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/sammy-rae-the-friends-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-03-20-8-pm/concert/18793264"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/4a/86/8e4a869a-ba1d-59ca-8709-88e8a65f5bc7/mzaf_6459755023891693813.plus.aac.p.m4a",
-        "track": "Kick It to Me",
-        "artist": "Sammy Rae & The Friends",
-        "kind": "Pop"
-      },
-      "slug": "sammy-rae-and-the-friends-2027-03-20"
-    },
-    {
-      "date": "2027-03-20",
-      "time": "20:00",
       "title": "Horseshoes & Hand Grenades",
       "support": null,
       "venue": "The Argo",
@@ -7955,6 +7728,30 @@
         "kind": "Alternative"
       },
       "slug": "alex-cameron-2027-03-20"
+    },
+    {
+      "date": "2027-03-20",
+      "time": "20:00",
+      "title": "Sammy Rae & The Friends",
+      "support": null,
+      "venue": "Turner Hall Ballroom",
+      "hood": "Westown",
+      "genre": "pop",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/sammy-rae-the-friends-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-03-20-8-pm/concert/18793264",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/sammy-rae-the-friends-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-03-20-8-pm/concert/18793264"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/4a/86/8e4a869a-ba1d-59ca-8709-88e8a65f5bc7/mzaf_6459755023891693813.plus.aac.p.m4a",
+        "track": "Kick It to Me",
+        "artist": "Sammy Rae & The Friends",
+        "kind": "Pop"
+      },
+      "slug": "sammy-rae-and-the-friends-2027-03-20"
     },
     {
       "date": "2027-03-21",
@@ -8645,6 +8442,30 @@
     {
       "date": "2027-04-02",
       "time": "19:30",
+      "title": "Tommy Luke",
+      "support": null,
+      "venue": "Falcon Bowl",
+      "hood": "Milwaukee",
+      "genre": "folk",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/tommy-luke-tickets/milwaukee-wisconsin-falcon-bowl-2027-04-02-7-30-pm/concert/19020754",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/tommy-luke-tickets/milwaukee-wisconsin-falcon-bowl-2027-04-02-7-30-pm/concert/19020754"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/e3/f4/d4e3f4f5-c1b8-eaec-c6c1-5ecd7e715a1f/mzaf_17454675083626781677.plus.aac.p.m4a",
+        "track": "Sex in the Morning",
+        "artist": "Tommy Luke",
+        "kind": "Folk"
+      },
+      "slug": "tommy-luke-2027-04-02"
+    },
+    {
+      "date": "2027-04-02",
+      "time": "19:30",
       "title": "Mystery Science Theater 3000",
       "support": null,
       "venue": "Riverside Theater",
@@ -8806,6 +8627,51 @@
         "kind": "Singer/Songwriter"
       },
       "slug": "matt-nathanson-2027-04-03"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/a60/1672e171-572d-470a-bd18-3efe2454fa60_RETINA_PORTRAIT_16_9.jpg",
+      "price": 32.39,
+      "date": "2027-04-04",
+      "time": "18:00",
+      "title": "Ismo Leikola",
+      "support": null,
+      "venue": "Milwaukee Improv",
+      "hood": "Brookfield",
+      "genre": "comedy",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/ismo-milwaukee-improv-main-room-tickets/14255184",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/ismo-milwaukee-improv-main-room-tickets/14255184",
+          "price": 32.39
+        }
+      ],
+      "slug": "ismo-leikola-2027-04-04"
+    },
+    {
+      "date": "2027-04-04",
+      "time": "20:00",
+      "title": "Matt Nathanson",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "folk",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/matt-nathanson-tickets/milwaukee-wisconsin-vivarium-2027-04-04-8-pm/concert/18832131",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/matt-nathanson-tickets/milwaukee-wisconsin-vivarium-2027-04-04-8-pm/concert/18832131"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d4/fa/67d4fa7e-db5f-8095-a0bb-b2967627026b/mzaf_2180634732533809047.plus.aac.p.m4a",
+        "track": "Come On Get Higher",
+        "artist": "Matt Nathanson",
+        "kind": "Singer/Songwriter"
+      },
+      "slug": "matt-nathanson-2027-04-04"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198029668%2F285524009645%2F1%2Foriginal.20261115-200203?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=16b75b4f2188743d5dbc80fd7c1b677e",
