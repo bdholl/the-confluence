@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "shows": [
-    {
-      "date": "2026-12-15",
-      "time": "19:00",
-      "title": "Little High Little Low",
-      "support": null,
-      "venue": "X-Ray Arcade",
-      "hood": "Cudahy",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/little-high-little-low-tickets/cudahy-wisconsin-x-ray-arcade-2026-12-15-7-pm/concert/18736016",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/little-high-little-low-tickets/cudahy-wisconsin-x-ray-arcade-2026-12-15-7-pm/concert/18736016"
-        }
-      ],
-      "slug": "little-high-little-low-2026-12-15"
-    },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195307286%2F285524009645%2F1%2Foriginal.20261007-190633?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f193a418bdf39832d08f520a3664e0e1",
       "date": "2026-12-16",
@@ -300,13 +282,14 @@
       "slug": "sons-of-serendip-2026-12-18"
     },
     {
+      "img": "https://s1.ticketm.net/dam/a/77e/972d27ad-61fd-43c1-9542-af8ab4f7377e_RETINA_PORTRAIT_16_9.jpg",
       "date": "2026-12-18",
       "time": "19:00",
       "title": "Rene Vaca",
       "support": "That Mexican OT",
       "venue": "Riverside Theater",
       "hood": "Downtown",
-      "genre": "other",
+      "genre": "comedy",
       "ticketer": "SeatGeek",
       "url": "https://seatgeek.com/rene-vaca-tickets/comedy/2026-12-18-7-pm/18608596",
       "offers": [
@@ -2391,17 +2374,17 @@
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198278298%2F285524009645%2F1%2Foriginal.20261118-214635?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.636&fp-y=0.493&s=f5035769ec8a583a53f40e335eaa0978",
       "date": "2027-01-22",
       "time": "20:00",
-      "title": "Krill",
+      "title": "Krill w/ Josh Evert & Sat. Nite Duets",
       "support": null,
       "venue": "The Argo",
       "hood": "Whitefish Bay",
       "genre": "indie",
       "ticketer": "Eventbrite",
-      "url": "https://www.eventbrite.com/e/krill-tickets-2004722713602",
+      "url": "https://www.eventbrite.com/e/krill-w-josh-evert-sat-nite-duets-tickets-2004722713602",
       "offers": [
         {
           "src": "Eventbrite",
-          "url": "https://www.eventbrite.com/e/krill-tickets-2004722713602"
+          "url": "https://www.eventbrite.com/e/krill-w-josh-evert-sat-nite-duets-tickets-2004722713602"
         }
       ],
       "preview": {
@@ -2410,7 +2393,7 @@
         "artist": "Krill",
         "kind": "Alternative"
       },
-      "slug": "krill-2027-01-22"
+      "slug": "krill-w-josh-evert-and-sat-nite-duets-2027-01-22"
     },
     {
       "date": "2027-01-22",
@@ -4063,24 +4046,6 @@
     {
       "date": "2027-02-12",
       "time": "19:30",
-      "title": "Aries Spears",
-      "support": null,
-      "venue": "Landmark Credit Union Live",
-      "hood": "Milwaukee",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098"
-        }
-      ],
-      "slug": "aries-spears-2027-02-12"
-    },
-    {
-      "date": "2027-02-12",
-      "time": "19:30",
       "title": "Jay Leno",
       "support": null,
       "venue": "Pabst Theater",
@@ -4095,6 +4060,24 @@
         }
       ],
       "slug": "jay-leno-2027-02-12"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "19:30",
+      "title": "Aries Spears",
+      "support": null,
+      "venue": "Landmark Credit Union Live",
+      "hood": "Milwaukee",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098"
+        }
+      ],
+      "slug": "aries-spears-2027-02-12"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/68d/19b97376-00f9-46dc-953e-47d5823d268d_RETINA_PORTRAIT_16_9.jpg",
@@ -4714,24 +4697,6 @@
     {
       "date": "2027-02-19",
       "time": "20:00",
-      "title": "SHAHERI",
-      "support": null,
-      "venue": "X-Ray Arcade",
-      "hood": "Cudahy",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243"
-        }
-      ],
-      "slug": "shaheri-2027-02-19"
-    },
-    {
-      "date": "2027-02-19",
-      "time": "20:00",
       "title": "Adrien Nunez",
       "support": null,
       "venue": "The Rave / Eagles Club",
@@ -4752,6 +4717,24 @@
         "kind": "Country"
       },
       "slug": "adrien-nunez-2027-02-19"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "20:00",
+      "title": "SHAHERI",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243"
+        }
+      ],
+      "slug": "shaheri-2027-02-19"
     },
     {
       "date": "2027-02-20",
@@ -5213,8 +5196,6 @@
     },
     {
       "img": "https://i.ticketweb.com/i/00/13/70/29/23_Edp.jpg?v=3",
-      "status": "offsale",
-      "onsale": "2026-12-15T16:00:00Z",
       "price": 19.3,
       "date": "2027-02-26",
       "time": "20:00",
@@ -5285,6 +5266,30 @@
         "kind": "Alternative"
       },
       "slug": "slothrust-2027-02-26"
+    },
+    {
+      "date": "2027-02-26",
+      "time": "20:00",
+      "title": "Doom Gong",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/doom-gong-tickets/milwaukee-wisconsin-vivarium-2027-02-26-8-pm/concert/19082515",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/doom-gong-tickets/milwaukee-wisconsin-vivarium-2027-02-26-8-pm/concert/19082515"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/d3/4a/1ad34af7-e8b7-ca29-7d06-1fe925ac5380/mzaf_11035071146167273291.plus.aac.p.m4a",
+        "track": "DOOM",
+        "artist": "DOOM GONG",
+        "kind": "Rock"
+      },
+      "slug": "doom-gong-2027-02-26"
     },
     {
       "date": "2027-02-26",
@@ -5450,6 +5455,24 @@
     {
       "date": "2027-02-27",
       "time": "19:30",
+      "title": "Jay And The Americans",
+      "support": null,
+      "venue": "South Milwaukee Performing Arts Center",
+      "hood": "South Milwaukee",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/jay-and-the-americans-tickets/south-milwaukee-wisconsin-south-milwaukee-performing-arts-center-2027-02-27-7-30-pm/concert/18885960",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/jay-and-the-americans-tickets/south-milwaukee-wisconsin-south-milwaukee-performing-arts-center-2027-02-27-7-30-pm/concert/18885960"
+        }
+      ],
+      "slug": "jay-and-the-americans-2027-02-27"
+    },
+    {
+      "date": "2027-02-27",
+      "time": "19:30",
       "title": "Andrew McMahon",
       "support": null,
       "venue": "Bradley Symphony Center",
@@ -5470,24 +5493,6 @@
         "kind": "Rock"
       },
       "slug": "andrew-mcmahon-2027-02-27"
-    },
-    {
-      "date": "2027-02-27",
-      "time": "19:30",
-      "title": "Jay And The Americans",
-      "support": null,
-      "venue": "South Milwaukee Performing Arts Center",
-      "hood": "South Milwaukee",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/jay-and-the-americans-tickets/south-milwaukee-wisconsin-south-milwaukee-performing-arts-center-2027-02-27-7-30-pm/concert/18885960",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/jay-and-the-americans-tickets/south-milwaukee-wisconsin-south-milwaukee-performing-arts-center-2027-02-27-7-30-pm/concert/18885960"
-        }
-      ],
-      "slug": "jay-and-the-americans-2027-02-27"
     },
     {
       "img": "https://i.ticketweb.com/i/00/13/67/73/63_Edp.jpg?v=3",
@@ -6210,11 +6215,11 @@
       "hood": "Westown",
       "genre": "metal",
       "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-ii-2027-03-09-8-pm/concert/18727586",
+      "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-09-8-pm/concert/18727582",
       "offers": [
         {
           "src": "SeatGeek",
-          "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-ii-2027-03-09-8-pm/concert/18727586"
+          "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-09-8-pm/concert/18727582"
         },
         {
           "src": "Ticketmaster",
@@ -7190,6 +7195,30 @@
       "slug": "yacht-house-2027-03-20"
     },
     {
+      "date": "2027-03-20",
+      "time": "19:00",
+      "title": "Bill Burr",
+      "support": null,
+      "venue": "Riverside Theater",
+      "hood": "Downtown",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/bill-burr-tickets/comedy/2027-03-20-7-pm/19080986",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/bill-burr-tickets/comedy/2027-03-20-7-pm/19080986"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/07/24/4a07249a-f82f-4da1-2129-f56e008a2089/mzaf_6368823634180394426.plus.aac.p.m4a",
+        "track": "Broke White People (ISATA 2000)",
+        "artist": "Bill Burr",
+        "kind": "Comedy"
+      },
+      "slug": "bill-burr-2027-03-20"
+    },
+    {
       "img": "https://i.ticketweb.com/i/00/13/14/52/84_Edp.jpg?v=3",
       "price": 19.3,
       "date": "2027-03-20",
@@ -7639,6 +7668,25 @@
       "slug": "goldie-boutilier-2027-03-26"
     },
     {
+      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199098430%2F285524009645%2F1%2Foriginal.20261202-231548?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=14f81a17ea8333340e8c3a946d571324",
+      "date": "2027-03-26",
+      "time": "20:00",
+      "title": "Nirvana Grunge Xperience w/ Seven Circle Sunrise (18+)",
+      "support": null,
+      "venue": "The Argo",
+      "hood": "Whitefish Bay",
+      "genre": "other",
+      "ticketer": "Eventbrite",
+      "url": "https://www.eventbrite.com/e/nirvana-grunge-xperience-w-seven-circle-sunrise-18-tickets-2004724678479",
+      "offers": [
+        {
+          "src": "Eventbrite",
+          "url": "https://www.eventbrite.com/e/nirvana-grunge-xperience-w-seven-circle-sunrise-18-tickets-2004724678479"
+        }
+      ],
+      "slug": "nirvana-grunge-xperience-w-seven-circle-sunrise-18-2027-03-26"
+    },
+    {
       "img": "https://s1.ticketm.net/dam/a/701/0218ef6e-f216-4974-b26b-39a242706701_RETINA_PORTRAIT_16_9.jpg",
       "price": 51.22,
       "date": "2027-03-27",
@@ -7915,8 +7963,6 @@
     },
     {
       "img": "https://i.ticketweb.com/i/00/13/70/27/53_Edp.jpg?v=3",
-      "status": "offsale",
-      "onsale": "2026-12-15T16:00:00Z",
       "price": 35.78,
       "date": "2027-03-28",
       "time": "19:30",
@@ -8751,6 +8797,31 @@
       "slug": "jo-koy-2027-04-10"
     },
     {
+      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199505706%2F285524009645%2F1%2Foriginal.20261209-201444?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.598&fp-y=0.496&s=c75079e086d64cc609e4ebc71ef7dccc",
+      "date": "2027-04-10",
+      "time": "20:00",
+      "title": "Gwenifer Raymond w/ Beefheart & McQuinn",
+      "support": null,
+      "venue": "The Argo",
+      "hood": "Whitefish Bay",
+      "genre": "folk",
+      "ticketer": "Eventbrite",
+      "url": "https://www.eventbrite.com/e/gwenifer-raymond-w-beefheart-mcquinn-tickets-2004725325414",
+      "offers": [
+        {
+          "src": "Eventbrite",
+          "url": "https://www.eventbrite.com/e/gwenifer-raymond-w-beefheart-mcquinn-tickets-2004725325414"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/46/42/754642ea-d88e-e39d-a299-b3c7051cabf6/mzaf_16565525331297071707.plus.aac.p.m4a",
+        "track": "Jack Parsons Blues",
+        "artist": "Gwenifer Raymond",
+        "kind": "Folk"
+      },
+      "slug": "gwenifer-raymond-w-beefheart-and-mcquinn-2027-04-10"
+    },
+    {
       "date": "2027-04-11",
       "time": "19:00",
       "title": "Gravity - Three Wicked Voices",
@@ -8886,6 +8957,24 @@
         "kind": "Comedy"
       },
       "slug": "steve-hofstetter-2027-04-13"
+    },
+    {
+      "date": "2027-04-14",
+      "time": "19:30",
+      "title": "Somewhere",
+      "support": null,
+      "venue": "Milwaukee Repertory Theater",
+      "hood": "Milwaukee",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-14-7-30-pm/concert/18910659",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-14-7-30-pm/concert/18910659"
+        }
+      ],
+      "slug": "somewhere-2027-04-14"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197451287%2F285524009645%2F1%2Foriginal.20261106-192213?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f27c39c188172d5b130d821f3e99d00b",
