@@ -1,274 +1,6 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "shows": [
-    {
-      "date": "2026-12-18",
-      "time": "14:00",
-      "title": "Sons of Serendip",
-      "support": null,
-      "venue": "Sharon Lynne Wilson Center for the Arts",
-      "hood": "Brookfield",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/sons-of-serendip-tickets/brookfield-wisconsin-sharon-lynne-wilson-center-for-the-arts-2026-12-18-2-pm/concert/18728932",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/sons-of-serendip-tickets/brookfield-wisconsin-sharon-lynne-wilson-center-for-the-arts-2026-12-18-2-pm/concert/18728932"
-        }
-      ],
-      "times": [
-        "14:00",
-        "19:30"
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8b/fb/39/8bfb39a5-8323-3b93-ebe5-5058c718185a/mzaf_3854521365412429731.plus.aac.p.m4a",
-        "track": "Somewhere Only We Know (Deluxe Version)",
-        "artist": "Sons of Serendip",
-        "kind": "New Age"
-      },
-      "slug": "sons-of-serendip-2026-12-18"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/77e/972d27ad-61fd-43c1-9542-af8ab4f7377e_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "title": "Rene Vaca",
-      "support": "That Mexican OT",
-      "venue": "Riverside Theater",
-      "hood": "Downtown",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/rene-vaca-tickets/comedy/2026-12-18-7-pm/18608596",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/rene-vaca-tickets/comedy/2026-12-18-7-pm/18608596"
-        },
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvw4f"
-        }
-      ],
-      "slug": "rene-vaca-2026-12-18"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "title": "How the Grinch Stole Christmas",
-      "support": null,
-      "venue": "Todd Wehr Theater at Marcus Center",
-      "hood": "Milwaukee",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_Jp",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70_Jp"
-        }
-      ],
-      "slug": "how-the-grinch-stole-christmas-2026-12-18"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/9d2/5f0ebea2-3344-4065-8ea3-1a9f6412b9d2_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-18",
-      "time": "19:00",
-      "title": "Jerry Seinfeld",
-      "support": null,
-      "venue": "Miller High Life Theatre",
-      "hood": "Westown",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/jerry-seinfeld-tickets/comedy/2026-12-18-7-pm/18499829",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/jerry-seinfeld-tickets/comedy/2026-12-18-7-pm/18499829"
-        },
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ9pb"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/27/7e/ed277e5e-b0cf-eaa0-b3ae-4222ec50154b/mzaf_5496791629214956137.plus.aac.p.m4a",
-        "track": "First Time Funny (feat. Larry Wilde)",
-        "artist": "Jerry Seinfeld",
-        "kind": "Comedy"
-      },
-      "slug": "jerry-seinfeld-2026-12-18"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/db8/c4da6e40-4fad-4560-9534-69624eacadb8_RETINA_PORTRAIT_16_9.jpg",
-      "price": 5,
-      "date": "2026-12-18",
-      "time": "19:00",
-      "title": "Billy Wayne Davis",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/billy-wayne-davis-milwaukee-improv-main-room-tickets/15108713",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/billy-wayne-davis-milwaukee-improv-main-room-tickets/15108713",
-          "price": 5
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/ef/06/14ef06d5-07d7-111f-4b6c-5e3fa0f65ba4/mzaf_11072452503920654312.plus.aac.p.m4a",
-        "track": "The Family",
-        "artist": "Billy Wayne Davis",
-        "kind": "Comedy"
-      },
-      "slug": "billy-wayne-davis-2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:00",
-      "title": "Shuler King",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/shuler-king-tickets/comedy/2026-12-18-7-pm/18526506"
-        }
-      ],
-      "times": [
-        "19:00",
-        "21:15"
-      ],
-      "slug": "shuler-king-2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:00",
-      "title": "Lorie Line",
-      "support": null,
-      "venue": "Oconomowoc Arts Center",
-      "hood": "Oconomowoc",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/lorie-line-tickets/oconomowoc-wisconsin-oconomowoc-arts-center-2026-12-18-7-pm/concert/18936079",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/lorie-line-tickets/oconomowoc-wisconsin-oconomowoc-arts-center-2026-12-18-7-pm/concert/18936079"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/67/20/b967203b-f2eb-fb58-311c-2179e14658be/mzaf_6803985813987815569.plus.aac.p.m4a",
-        "track": "Time To Say Goodbye",
-        "artist": "Lorie Line",
-        "kind": "Easy Listening"
-      },
-      "slug": "lorie-line-2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:30",
-      "title": "Cherry Poppin' Daddies",
-      "support": null,
-      "venue": "The Bend Theater",
-      "hood": "West Bend",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/cherry-poppin-daddies-tickets/west-bend-wisconsin-the-bend-theater-2026-12-18-7-30-pm/concert/18835683",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/cherry-poppin-daddies-tickets/west-bend-wisconsin-the-bend-theater-2026-12-18-7-30-pm/concert/18835683"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/e1/17/67e11780-4364-fbda-27f0-8d795626aeb9/mzaf_3448911766991760025.plus.aac.p.m4a",
-        "track": "Zoot Suit Riot",
-        "artist": "Cherry Poppin' Daddies",
-        "kind": "Rock"
-      },
-      "slug": "cherry-poppin-daddies-2026-12-18"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/4b1/51028dc3-30bd-4d75-908f-fbd757eb04b1_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "title": "The Bad Plus",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "jazz",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/the-bad-plus-tickets/milwaukee-wisconsin-vivarium-2026-12-18-8-pm/concert/18363608",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-bad-plus-tickets/milwaukee-wisconsin-vivarium-2026-12-18-8-pm/concert/18363608"
-        },
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J7xZ"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3e/a8/b2/3ea8b260-7b16-d678-f617-2448709193a5/mzaf_14794000909161511153.plus.aac.p.m4a",
-        "track": "Kerosene II",
-        "artist": "The Bad Plus",
-        "kind": "Contemporary Jazz"
-      },
-      "slug": "the-bad-plus-2026-12-18"
-    },
-    {
-      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197618568%2F285524009645%2F1%2Foriginal.20261109-190839?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d4f79e952261062e7dc3d9e92c6e31ba",
-      "date": "2026-12-18",
-      "time": "20:00",
-      "title": "Another One: The Premier Grateful Dead Experience!",
-      "support": null,
-      "venue": "The Argo",
-      "hood": "Whitefish Bay",
-      "genre": "other",
-      "ticketer": "Eventbrite",
-      "url": "https://www.eventbrite.com/e/another-one-the-premier-grateful-dead-experience-tickets-2004457581585",
-      "offers": [
-        {
-          "src": "Eventbrite",
-          "url": "https://www.eventbrite.com/e/another-one-the-premier-grateful-dead-experience-tickets-2004457581585"
-        }
-      ],
-      "slug": "another-one-the-premier-grateful-dead-experience-2026-12-18"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "21:00",
-      "title": "DREZO",
-      "support": null,
-      "venue": "Miramar Theatre",
-      "hood": "Milwaukee",
-      "genre": "electronic",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/drezo-tickets/milwaukee-wisconsin-miramar-theatre-milwaukee-2026-12-18-9-pm/concert/18804694",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/drezo-tickets/milwaukee-wisconsin-miramar-theatre-milwaukee-2026-12-18-9-pm/concert/18804694"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/bd/dc/dabddc7f-b8f8-8cab-6547-657b347ce3fa/mzaf_8499706994901552466.plus.aac.p.m4a",
-        "track": "Malice",
-        "artist": "Drezo",
-        "kind": "Dance"
-      },
-      "slug": "drezo-2026-12-18"
-    },
     {
       "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
       "date": "2026-12-19",
@@ -1867,30 +1599,6 @@
     {
       "date": "2027-01-17",
       "time": "20:00",
-      "title": "Rebirth Brass Band",
-      "support": null,
-      "venue": "The Rave / Eagles Club",
-      "hood": "Westown",
-      "genre": "jazz",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/rebirth-brass-band-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-17-8-pm/concert/18865242",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/rebirth-brass-band-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-17-8-pm/concert/18865242"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/1e/b6/0e1eb63c-c79f-8e59-dac1-10f989413287/mzaf_1227453732088677046.plus.aac.p.m4a",
-        "track": "Cassanova",
-        "artist": "Rebirth Brass Band",
-        "kind": "Jazz"
-      },
-      "slug": "rebirth-brass-band-2027-01-17"
-    },
-    {
-      "date": "2027-01-17",
-      "time": "20:00",
       "title": "The Last Revel",
       "support": null,
       "venue": "Vivarium",
@@ -1911,6 +1619,30 @@
         "kind": "Singer/Songwriter"
       },
       "slug": "the-last-revel-2027-01-17"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "20:00",
+      "title": "Rebirth Brass Band",
+      "support": null,
+      "venue": "The Rave / Eagles Club",
+      "hood": "Westown",
+      "genre": "jazz",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/rebirth-brass-band-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-17-8-pm/concert/18865242",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/rebirth-brass-band-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-17-8-pm/concert/18865242"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/1e/b6/0e1eb63c-c79f-8e59-dac1-10f989413287/mzaf_1227453732088677046.plus.aac.p.m4a",
+        "track": "Cassanova",
+        "artist": "Rebirth Brass Band",
+        "kind": "Jazz"
+      },
+      "slug": "rebirth-brass-band-2027-01-17"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199925062%2F285524009645%2F1%2Foriginal.20261216-192555?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0e1aaee71224c0901075155f1690ca0f",
@@ -2293,24 +2025,6 @@
         }
       ],
       "slug": "candlelight-tribute-to-queen-and-the-beatles-2027-01-23"
-    },
-    {
-      "date": "2027-01-23",
-      "time": "19:00",
-      "title": "Grits and Eggs Podcast",
-      "support": null,
-      "venue": "Turner Hall Ballroom",
-      "hood": "Westown",
-      "genre": "other",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvfkk",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvfkk"
-        }
-      ],
-      "slug": "grits-and-eggs-podcast-2027-01-23"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/8a7/7c1f4e59-9edc-4ca8-886b-9e4811fe78a7_1752431_RETINA_PORTRAIT_16_9.jpg",
@@ -3207,6 +2921,37 @@
       "slug": "jj-williamson-2027-02-05"
     },
     {
+      "img": "https://i.ticketweb.com/i/00/13/71/76/63_Edp.jpg?v=4",
+      "price": 57.75,
+      "date": "2027-02-05",
+      "time": "19:00",
+      "title": "Ralph Barbosa",
+      "support": null,
+      "venue": "Milwaukee Improv",
+      "hood": "Brookfield",
+      "genre": "comedy",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/ralph-barbosa-milwaukee-improv-main-room-tickets/15130633",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/ralph-barbosa-milwaukee-improv-main-room-tickets/15130633",
+          "price": 57.75
+        }
+      ],
+      "times": [
+        "19:00",
+        "21:15"
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f4/14/aaf4145c-be31-b0d3-9e7e-80ca2e5dc5a3/mzaf_6268324171902603411.plus.aac.p.m4a",
+        "track": "Passenger Princess",
+        "artist": "Ralph Barbosa",
+        "kind": "Comedy"
+      },
+      "slug": "ralph-barbosa-2027-02-05"
+    },
+    {
       "img": "https://s1.ticketm.net/dam/a/939/e9983c3b-750c-455b-9b85-d7470a893939_RETINA_PORTRAIT_16_9.jpg",
       "price": 64.03,
       "date": "2027-02-05",
@@ -3347,6 +3092,37 @@
         "21:00"
       ],
       "slug": "jj-williamson-2027-02-06"
+    },
+    {
+      "img": "https://i.ticketweb.com/i/00/13/71/76/63_Edp.jpg?v=4",
+      "price": 57.75,
+      "date": "2027-02-06",
+      "time": "18:30",
+      "title": "Ralph Barbosa",
+      "support": null,
+      "venue": "Milwaukee Improv",
+      "hood": "Brookfield",
+      "genre": "comedy",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/ralph-barbosa-milwaukee-improv-main-room-tickets/15130653",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/ralph-barbosa-milwaukee-improv-main-room-tickets/15130653",
+          "price": 57.75
+        }
+      ],
+      "times": [
+        "18:30",
+        "21:00"
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/f4/14/aaf4145c-be31-b0d3-9e7e-80ca2e5dc5a3/mzaf_6268324171902603411.plus.aac.p.m4a",
+        "track": "Passenger Princess",
+        "artist": "Ralph Barbosa",
+        "kind": "Comedy"
+      },
+      "slug": "ralph-barbosa-2027-02-06"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/939/e9983c3b-750c-455b-9b85-d7470a893939_RETINA_PORTRAIT_16_9.jpg",
@@ -4212,24 +3988,6 @@
     {
       "date": "2027-02-13",
       "time": "20:00",
-      "title": "After The Love Has Gone 2",
-      "support": null,
-      "venue": "Pabst Theater",
-      "hood": "Downtown",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289"
-        }
-      ],
-      "slug": "after-the-love-has-gone-2-2027-02-13"
-    },
-    {
-      "date": "2027-02-13",
-      "time": "20:00",
       "title": "Jump - Van Halen Experience",
       "support": null,
       "venue": "The Argo",
@@ -4263,6 +4021,24 @@
         }
       ],
       "slug": "jump-america-s-van-halen-experience-2027-02-13"
+    },
+    {
+      "date": "2027-02-13",
+      "time": "20:00",
+      "title": "After The Love Has Gone 2",
+      "support": null,
+      "venue": "Pabst Theater",
+      "hood": "Downtown",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289"
+        }
+      ],
+      "slug": "after-the-love-has-gone-2-2027-02-13"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/331/59b2e836-bf9a-486b-8070-3812381e3331_RETINA_PORTRAIT_16_9.jpg",
@@ -4603,24 +4379,6 @@
     {
       "date": "2027-02-19",
       "time": "20:00",
-      "title": "SHAHERI",
-      "support": null,
-      "venue": "X-Ray Arcade",
-      "hood": "Cudahy",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243"
-        }
-      ],
-      "slug": "shaheri-2027-02-19"
-    },
-    {
-      "date": "2027-02-19",
-      "time": "20:00",
       "title": "Adrien Nunez",
       "support": null,
       "venue": "The Rave / Eagles Club",
@@ -4641,6 +4399,24 @@
         "kind": "Country"
       },
       "slug": "adrien-nunez-2027-02-19"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "20:00",
+      "title": "SHAHERI",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243"
+        }
+      ],
+      "slug": "shaheri-2027-02-19"
     },
     {
       "date": "2027-02-20",
@@ -4767,6 +4543,25 @@
         }
       ],
       "slug": "mama-tried-motorcycle-show-2027-02-21"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/442/30c353ea-61e3-496e-9f2a-f812f4e40442_RETINA_PORTRAIT_16_9.jpg",
+      "date": "2027-02-21",
+      "time": "19:00",
+      "title": "THE LEGEND OF KORRA IN CONCERT",
+      "support": null,
+      "venue": "Riverside Theater",
+      "hood": "Downtown",
+      "genre": "other",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J4ua",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7J4ua"
+        }
+      ],
+      "slug": "the-legend-of-korra-in-concert-2027-02-21"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/462/e84c331f-2873-4934-b5c0-eb36e894a462_RETINA_PORTRAIT_16_9.jpg",
@@ -5122,6 +4917,7 @@
       "slug": "drew-lowe-group-2027-02-26"
     },
     {
+      "img": "https://s1.ticketm.net/dam/a/84e/ce2886d5-51a2-42ae-aca8-fdb09936084e_RETINA_PORTRAIT_16_9.jpg",
       "date": "2027-02-26",
       "time": "20:00",
       "title": "McCoy Moore",
@@ -5176,30 +4972,6 @@
     {
       "date": "2027-02-26",
       "time": "20:00",
-      "title": "Twin Temple",
-      "support": null,
-      "venue": "Turner Hall Ballroom",
-      "hood": "Westown",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/twin-temple-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-26-8-pm/concert/18762192",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/twin-temple-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-26-8-pm/concert/18762192"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/49/0e/20490e84-51d6-f235-4c2c-62908bdc7d06/mzaf_8994395844031905326.plus.aac.p.m4a",
-        "track": "Doomed Lovers",
-        "artist": "Twin Temple",
-        "kind": "Rock"
-      },
-      "slug": "twin-temple-2027-02-26"
-    },
-    {
-      "date": "2027-02-26",
-      "time": "20:00",
       "title": "Slothrust",
       "support": null,
       "venue": "X-Ray Arcade",
@@ -5220,6 +4992,30 @@
         "kind": "Alternative"
       },
       "slug": "slothrust-2027-02-26"
+    },
+    {
+      "date": "2027-02-26",
+      "time": "20:00",
+      "title": "Twin Temple",
+      "support": null,
+      "venue": "Turner Hall Ballroom",
+      "hood": "Westown",
+      "genre": "rock",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/twin-temple-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-26-8-pm/concert/18762192",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/twin-temple-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-26-8-pm/concert/18762192"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/49/0e/20490e84-51d6-f235-4c2c-62908bdc7d06/mzaf_8994395844031905326.plus.aac.p.m4a",
+        "track": "Doomed Lovers",
+        "artist": "Twin Temple",
+        "kind": "Rock"
+      },
+      "slug": "twin-temple-2027-02-26"
     },
     {
       "date": "2027-02-27",
@@ -5518,30 +5314,6 @@
     {
       "date": "2027-02-28",
       "time": "19:00",
-      "title": "Mike Viola",
-      "support": null,
-      "venue": "X-Ray Arcade",
-      "hood": "Cudahy",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/mike-viola-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-28-7-pm/concert/18827507",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/mike-viola-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-28-7-pm/concert/18827507"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/a8/87/77a887e1-8000-a551-1d21-7e8c5df83012/mzaf_4283521553607767968.plus.aac.p.m4a",
-        "track": "The Biggest Fan",
-        "artist": "Mike Viola",
-        "kind": "Rock"
-      },
-      "slug": "mike-viola-2027-02-28"
-    },
-    {
-      "date": "2027-02-28",
-      "time": "19:00",
       "title": "Liquid Stranger",
       "support": "Sully, Twopercent",
       "venue": "Miramar Theatre",
@@ -5562,6 +5334,30 @@
         "kind": "Electronic"
       },
       "slug": "liquid-stranger-2027-02-28"
+    },
+    {
+      "date": "2027-02-28",
+      "time": "19:00",
+      "title": "Mike Viola",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "rock",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/mike-viola-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-28-7-pm/concert/18827507",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/mike-viola-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-28-7-pm/concert/18827507"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/a8/87/77a887e1-8000-a551-1d21-7e8c5df83012/mzaf_4283521553607767968.plus.aac.p.m4a",
+        "track": "The Biggest Fan",
+        "artist": "Mike Viola",
+        "kind": "Rock"
+      },
+      "slug": "mike-viola-2027-02-28"
     },
     {
       "date": "2027-02-28",
@@ -5897,24 +5693,6 @@
     {
       "date": "2027-03-05",
       "time": "20:00",
-      "title": "Hyryder",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/hyryder-tickets/milwaukee-wisconsin-vivarium-2027-03-05-8-pm/concert/18526580",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/hyryder-tickets/milwaukee-wisconsin-vivarium-2027-03-05-8-pm/concert/18526580"
-        }
-      ],
-      "slug": "hyryder-2027-03-05"
-    },
-    {
-      "date": "2027-03-05",
-      "time": "20:00",
       "title": "Hayden Coffman",
       "support": null,
       "venue": "The Rave / Eagles Club",
@@ -5935,6 +5713,24 @@
         "kind": "Country"
       },
       "slug": "hayden-coffman-2027-03-05"
+    },
+    {
+      "date": "2027-03-05",
+      "time": "20:00",
+      "title": "Hyryder",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/hyryder-tickets/milwaukee-wisconsin-vivarium-2027-03-05-8-pm/concert/18526580",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/hyryder-tickets/milwaukee-wisconsin-vivarium-2027-03-05-8-pm/concert/18526580"
+        }
+      ],
+      "slug": "hyryder-2027-03-05"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199018626%2F285524009645%2F1%2Foriginal.20261201-212502?w=640&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=dec7030b3175e0cc0a98143aec40b60c",
@@ -6026,6 +5822,7 @@
       "slug": "trey-kennedy-2027-03-06"
     },
     {
+      "img": "https://s1.ticketm.net/dam/a/309/a2d8db66-8929-4024-9047-99e4bb80c309_RETINA_PORTRAIT_16_9.jpg",
       "date": "2027-03-06",
       "time": "18:45",
       "title": "Nervosa",
@@ -6971,13 +6768,14 @@
       "slug": "from-ashes-to-new-2027-03-19"
     },
     {
+      "img": "https://s1.ticketm.net/dam/a/e7e/959efa20-49d2-4e93-87dd-782ff057de7e_RETINA_PORTRAIT_16_9.jpg",
       "date": "2027-03-19",
       "time": "19:00",
       "title": "Lucas Zelnick",
       "support": null,
       "venue": "Turner Hall Ballroom",
       "hood": "Westown",
-      "genre": "other",
+      "genre": "comedy",
       "ticketer": "SeatGeek",
       "url": "https://seatgeek.com/lucas-zelnick-tickets/comedy/2027-03-19-7-pm/18526331",
       "offers": [
@@ -8109,8 +7907,6 @@
     },
     {
       "img": "https://i.ticketweb.com/i/00/13/69/31/43_Edp.jpg?v=5",
-      "status": "offsale",
-      "onsale": "2026-12-18T18:00:00Z",
       "price": 30.37,
       "date": "2027-03-30",
       "time": "19:30",
@@ -8632,7 +8428,7 @@
       "slug": "matt-nathanson-2027-04-04"
     },
     {
-      "img": "https://i.ticketweb.com/i/00/13/70/80/63_Edp.jpg?v=3",
+      "img": "https://i.ticketweb.com/i/00/13/70/80/63_Edp.jpg?v=4",
       "status": "offsale",
       "onsale": "2026-12-19T18:00:00Z",
       "price": 46.08,
@@ -8723,6 +8519,33 @@
         "kind": "Hard Rock"
       },
       "slug": "rasputina-2027-04-06"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/39b/dcd39833-da73-4cf6-bb8b-384026f9d39b_RETINA_PORTRAIT_16_9.jpg",
+      "price": 0,
+      "date": "2027-04-08",
+      "time": "19:00",
+      "title": "Rend Collective",
+      "support": null,
+      "venue": "Discover Church",
+      "hood": "Oak Creek",
+      "genre": "other",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/the-good-old-days-start-discover-church-tickets/15129973",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/the-good-old-days-start-discover-church-tickets/15129973",
+          "price": 0
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/26/ac/f426ac02-d447-6d16-6ba5-c69fed0c4a6d/mzaf_13347535594686702267.plus.aac.p.m4a",
+        "track": "Evergreen",
+        "artist": "Rend Collective",
+        "kind": "Christian"
+      },
+      "slug": "rend-collective-2027-04-08"
     },
     {
       "img": "https://i.ticketweb.com/i/00/13/16/03/44_Edp.jpg?v=4",
@@ -9400,6 +9223,149 @@
         }
       ],
       "slug": "somewhere-2027-04-16"
+    },
+    {
+      "date": "2027-04-17",
+      "time": "15:00",
+      "title": "Somewhere",
+      "support": null,
+      "venue": "Milwaukee Repertory Theater",
+      "hood": "Milwaukee",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-17-3-pm/concert/18910667",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-17-3-pm/concert/18910667"
+        }
+      ],
+      "times": [
+        "15:00",
+        "20:00"
+      ],
+      "slug": "somewhere-2027-04-17"
+    },
+    {
+      "img": "https://i.ticketweb.com/i/00/13/11/61/04_Edp.jpg?v=7",
+      "price": 26.22,
+      "date": "2027-04-17",
+      "time": "18:30",
+      "title": "Zainab Johnson",
+      "support": null,
+      "venue": "Milwaukee Improv",
+      "hood": "Brookfield",
+      "genre": "comedy",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/zainab-johnson-milwaukee-improv-main-room-tickets/14403464",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/zainab-johnson-milwaukee-improv-main-room-tickets/14403464",
+          "price": 26.22
+        },
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/zainab-johnson-tickets/comedy/2027-04-17-6-30-pm/19067919"
+        }
+      ],
+      "times": [
+        "18:30",
+        "21:00"
+      ],
+      "slug": "zainab-johnson-2027-04-17"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/23b/46729242-2494-46a5-a287-5eb94253f23b_RETINA_PORTRAIT_16_9.jpg",
+      "date": "2027-04-17",
+      "time": "19:00",
+      "title": "Des Bishop",
+      "support": null,
+      "venue": "Pabst Theater",
+      "hood": "Downtown",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/des-bishop-tickets/comedy/2027-04-17-7-pm/18791754",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/des-bishop-tickets/comedy/2027-04-17-7-pm/18791754"
+        },
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA_aI"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/57/03/f457038c-79dd-9218-6096-cdfac555305f/mzaf_908180148022934539.plus.aac.p.m4a",
+        "track": "Irish Alcoholics Anonymous (Jfl 2010)",
+        "artist": "Des Bishop",
+        "kind": "Comedy"
+      },
+      "slug": "des-bishop-2027-04-17"
+    },
+    {
+      "img": "https://i.ticketweb.com/i/00/13/67/83/03_Edp.jpg?v=3",
+      "price": 19.3,
+      "date": "2027-04-17",
+      "time": "20:00",
+      "title": "Cosmic Railroad's Grateful Dead Night",
+      "support": null,
+      "venue": "Shank Hall",
+      "hood": "East Side",
+      "genre": "rock",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/cosmic-railroads-grateful-dead-night-shank-hall-tickets/15083833",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/cosmic-railroads-grateful-dead-night-shank-hall-tickets/15083833",
+          "price": 19.3
+        }
+      ],
+      "slug": "cosmic-railroad-s-grateful-dead-night-2027-04-17"
+    },
+    {
+      "date": "2027-04-17",
+      "time": "20:00",
+      "title": "Couples Therapy",
+      "support": null,
+      "venue": "Turner Hall Ballroom",
+      "hood": "Westown",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/couples-therapy-tickets/comedy/2027-04-17-8-pm/19038236",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/couples-therapy-tickets/comedy/2027-04-17-8-pm/19038236"
+        }
+      ],
+      "slug": "couples-therapy-2027-04-17"
+    },
+    {
+      "date": "2027-04-17",
+      "time": "20:00",
+      "title": "My New Band Believe",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "indie",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/my-new-band-believe-tickets/milwaukee-wisconsin-vivarium-2027-04-17-8-pm/concert/18832155",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/my-new-band-believe-tickets/milwaukee-wisconsin-vivarium-2027-04-17-8-pm/concert/18832155"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/90/ac/6990acab-6b05-e8f1-599b-0ce0be3d1c6f/mzaf_16568159373267872666.plus.aac.p.m4a",
+        "track": "Love Story",
+        "artist": "My New Band Believe",
+        "kind": "Alternative"
+      },
+      "slug": "my-new-band-believe-2027-04-17"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195109167%2F285524009645%2F1%2Foriginal.20261005-191604?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=06ed70e1aa3b761c2fc708ffeb5eee3f",
