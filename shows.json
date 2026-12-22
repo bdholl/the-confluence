@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "shows": [
-    {
-      "img": "https://i.ticketweb.com/i/00/12/93/41/04_Edp.jpg?v=7",
-      "price": 30.37,
-      "date": "2026-12-21",
-      "time": "19:00",
-      "title": "The Sleighriders",
-      "support": null,
-      "venue": "Shank Hall",
-      "hood": "East Side",
-      "genre": "rock",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/the-sleighriders-shank-hall-tickets/14215624",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/the-sleighriders-shank-hall-tickets/14215624",
-          "price": 30.37
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/d9/ea/f0/d9eaf0ec-5b0c-fb1e-e709-8853771dab20/mzaf_2869889541109299635.plus.aac.p.m4a",
-        "track": "Mr Santa",
-        "artist": "The Sleighriders",
-        "kind": "Soundtrack"
-      },
-      "slug": "the-sleighriders-2026-12-21"
-    },
     {
       "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
       "date": "2026-12-22",
@@ -130,6 +103,25 @@
         }
       ],
       "slug": "how-the-grinch-stole-christmas-2026-12-24"
+    },
+    {
+      "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200232907%2F2748863006061%2F1%2Foriginal.20261221-213726?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.498&fp-y=0.148&s=99ed033966ca7392565552f904709717",
+      "date": "2026-12-24",
+      "time": "16:00",
+      "title": "Christmas Eve: Drinks with the Owners + Christopher's Project",
+      "support": null,
+      "venue": "The Argo",
+      "hood": "Whitefish Bay",
+      "genre": "other",
+      "ticketer": "Eventbrite",
+      "url": "https://www.eventbrite.com/e/christmas-eve-drinks-with-the-owners-christophers-project-tickets-2007664128453",
+      "offers": [
+        {
+          "src": "Eventbrite",
+          "url": "https://www.eventbrite.com/e/christmas-eve-drinks-with-the-owners-christophers-project-tickets-2007664128453"
+        }
+      ],
+      "slug": "christmas-eve-drinks-with-the-owners-christopher-s-project-2026-12-24"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/4d4/d963b745-c842-4a74-8678-58e1508774d4_RETINA_PORTRAIT_16_9.jpg",
@@ -902,6 +894,7 @@
       "slug": "dave-chappelle-2027-01-12"
     },
     {
+      "img": "https://s1.ticketm.net/dam/a/31a/668310e1-62b3-4c24-9b83-b0006265d31a_RETINA_PORTRAIT_16_9.jpg",
       "date": "2027-01-13",
       "time": "19:00",
       "title": "Dave Chappelle",
@@ -909,9 +902,13 @@
       "venue": "Pabst Theater",
       "hood": "Downtown",
       "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/dave-chappelle-tickets/comedy/2027-01-13-7-pm/19112334",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.pabsttheatergroup.com/events/detail/dave-chappelle-2027",
       "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.pabsttheatergroup.com/events/detail/dave-chappelle-2027"
+        },
         {
           "src": "SeatGeek",
           "url": "https://seatgeek.com/dave-chappelle-tickets/comedy/2027-01-13-7-pm/19112334"
@@ -947,6 +944,35 @@
       ],
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194302139%2F285524009645%2F1%2Foriginal.20260924-175653?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e186f94a1ebed70533dc4bd9dc8e7faf",
       "slug": "dave-matthews-tribute-band-2027-01-13"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/31a/668310e1-62b3-4c24-9b83-b0006265d31a_RETINA_PORTRAIT_16_9.jpg",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "title": "Dave Chappelle",
+      "support": null,
+      "venue": "Pabst Theater",
+      "hood": "Downtown",
+      "genre": "comedy",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.pabsttheatergroup.com/events/detail/dave-chappelle-2027",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.pabsttheatergroup.com/events/detail/dave-chappelle-2027"
+        },
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/dave-chappelle-tickets/comedy/2027-01-14-7-pm/19113866"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ec/b4/e7ecb460-b52f-fc2c-949c-b3cc66fc9b27/mzaf_2582673447361673814.plus.aac.p.m4a",
+        "track": "Went to Prison Twice (Jfl 2000)",
+        "artist": "Dave Chappelle",
+        "kind": "Comedy"
+      },
+      "slug": "dave-chappelle-2027-01-14"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/270/df3fcb4f-5271-4408-90fc-868a6521b270_RETINA_PORTRAIT_16_9.jpg",
@@ -1399,30 +1425,6 @@
     {
       "date": "2027-01-17",
       "time": "20:00",
-      "title": "The Last Revel",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "festival",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/c2/2f/67c22f21-3312-8a07-3dea-ad5bec3fe397/mzaf_1546078836429492975.plus.aac.p.m4a",
-        "track": "Engine Trouble",
-        "artist": "The Last Revel",
-        "kind": "Singer/Songwriter"
-      },
-      "slug": "the-last-revel-2027-01-17"
-    },
-    {
-      "date": "2027-01-17",
-      "time": "20:00",
       "title": "Rebirth Brass Band",
       "support": null,
       "venue": "The Rave / Eagles Club",
@@ -1443,6 +1445,30 @@
         "kind": "Jazz"
       },
       "slug": "rebirth-brass-band-2027-01-17"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "20:00",
+      "title": "The Last Revel",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "festival",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/c2/2f/67c22f21-3312-8a07-3dea-ad5bec3fe397/mzaf_1546078836429492975.plus.aac.p.m4a",
+        "track": "Engine Trouble",
+        "artist": "The Last Revel",
+        "kind": "Singer/Songwriter"
+      },
+      "slug": "the-last-revel-2027-01-17"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199925062%2F285524009645%2F1%2Foriginal.20261216-192555?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0e1aaee71224c0901075155f1690ca0f",
@@ -2755,24 +2781,6 @@
       "slug": "andrew-santino-2027-02-05"
     },
     {
-      "date": "2027-02-05",
-      "time": "19:30",
-      "title": "Bingo Loco",
-      "support": null,
-      "venue": "Turner Hall Ballroom",
-      "hood": "Westown",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/bingo-loco-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-05-7-30-pm/concert/19023623",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/bingo-loco-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-05-7-30-pm/concert/19023623"
-        }
-      ],
-      "slug": "bingo-loco-2027-02-05"
-    },
-    {
       "img": "https://i.ticketweb.com/i/00/12/97/00/94_Edp.jpg?v=6",
       "price": 24.96,
       "date": "2027-02-05",
@@ -3475,24 +3483,6 @@
     {
       "date": "2027-02-12",
       "time": "19:30",
-      "title": "Jay Leno",
-      "support": null,
-      "venue": "Pabst Theater",
-      "hood": "Downtown",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/jay-leno-tickets/comedy/2027-02-12-7-30-pm/18787004",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/jay-leno-tickets/comedy/2027-02-12-7-30-pm/18787004"
-        }
-      ],
-      "slug": "jay-leno-2027-02-12"
-    },
-    {
-      "date": "2027-02-12",
-      "time": "19:30",
       "title": "Aries Spears",
       "support": null,
       "venue": "Landmark Credit Union Live",
@@ -3507,6 +3497,24 @@
         }
       ],
       "slug": "aries-spears-2027-02-12"
+    },
+    {
+      "date": "2027-02-12",
+      "time": "19:30",
+      "title": "Jay Leno",
+      "support": null,
+      "venue": "Pabst Theater",
+      "hood": "Downtown",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/jay-leno-tickets/comedy/2027-02-12-7-30-pm/18787004",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/jay-leno-tickets/comedy/2027-02-12-7-30-pm/18787004"
+        }
+      ],
+      "slug": "jay-leno-2027-02-12"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/68d/19b97376-00f9-46dc-953e-47d5823d268d_RETINA_PORTRAIT_16_9.jpg",
@@ -4147,24 +4155,6 @@
     {
       "date": "2027-02-19",
       "time": "20:00",
-      "title": "SHAHERI",
-      "support": null,
-      "venue": "X-Ray Arcade",
-      "hood": "Cudahy",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243"
-        }
-      ],
-      "slug": "shaheri-2027-02-19"
-    },
-    {
-      "date": "2027-02-19",
-      "time": "20:00",
       "title": "Adrien Nunez",
       "support": null,
       "venue": "The Rave / Eagles Club",
@@ -4185,6 +4175,24 @@
         "kind": "Country"
       },
       "slug": "adrien-nunez-2027-02-19"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "20:00",
+      "title": "SHAHERI",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243"
+        }
+      ],
+      "slug": "shaheri-2027-02-19"
     },
     {
       "date": "2027-02-20",
@@ -5777,11 +5785,11 @@
       "hood": "Westown",
       "genre": "metal",
       "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-09-8-pm/concert/18727582",
+      "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-ii-2027-03-09-8-pm/concert/18727586",
       "offers": [
         {
           "src": "SeatGeek",
-          "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-09-8-pm/concert/18727582"
+          "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-ii-2027-03-09-8-pm/concert/18727586"
         },
         {
           "src": "Ticketmaster",
@@ -9049,6 +9057,31 @@
       "slug": "somewhere-2027-04-16"
     },
     {
+      "tbd": true,
+      "date": "2027-04-17",
+      "time": "03:30",
+      "title": "Knifeplay",
+      "support": null,
+      "venue": "Cactus Club",
+      "hood": "Bay View",
+      "genre": "indie",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/knifeplay-tickets/milwaukee-wisconsin-cactus-club-2027-04-17-3-30-am/concert/19114839",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/knifeplay-tickets/milwaukee-wisconsin-cactus-club-2027-04-17-3-30-am/concert/19114839"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/96/e1/d696e13e-9b89-8eb5-6320-70f6cbb1eaa3/mzaf_4618134676030328455.plus.aac.p.m4a",
+        "track": "Tears (2024 Remaster)",
+        "artist": "Knifeplay",
+        "kind": "Alternative"
+      },
+      "slug": "knifeplay-2027-04-17"
+    },
+    {
       "date": "2027-04-17",
       "time": "15:00",
       "title": "Somewhere",
@@ -9276,6 +9309,34 @@
         }
       ],
       "slug": "extc-2027-04-19"
+    },
+    {
+      "date": "2027-04-20",
+      "time": "19:00",
+      "title": "The Interrupters",
+      "support": null,
+      "venue": "The Rave / Eagles Club",
+      "hood": "Westown",
+      "genre": "indie",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/the-interrupters-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-04-20-7-pm/concert/18613759",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/the-interrupters-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-04-20-7-pm/concert/18613759"
+        },
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAevZg"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/51/19/f4511911-9a26-d11b-1ec3-57f46b08999b/mzaf_17479201253202503296.plus.aac.p.m4a",
+        "track": "She's Kerosene",
+        "artist": "The Interrupters",
+        "kind": "Alternative"
+      },
+      "slug": "the-interrupters-2027-04-20"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195109167%2F285524009645%2F1%2Foriginal.20261005-191604?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=06ed70e1aa3b761c2fc708ffeb5eee3f",
