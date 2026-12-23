@@ -4,15 +4,6 @@ PRODID:-//The Confluence//Milwaukee Live Music//EN
 X-WR-CALNAME:The Confluence — Milwaukee Live Music
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-UID:2026-12-22-13:00-HowtheGrinchStoleChristmasToddWehrTheate@theconfluence
-DTSTART;TZID=America/Chicago:20261222T130000
-DTEND;TZID=America/Chicago:20261222T150000
-SUMMARY:How the Grinch Stole Christmas @ Todd Wehr Theater at Marcus Center
-LOCATION:Todd Wehr Theater at Marcus Center\, Milwaukee
-DESCRIPTION:Tickets: https://www.ticketmaster.com/event/Z7r9jZ1A70OoO
-URL:https://www.ticketmaster.com/event/Z7r9jZ1A70OoO
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-23-13:00-HowtheGrinchStoleChristmasToddWehrTheate@theconfluence
 DTSTART;TZID=America/Chicago:20261223T130000
 DTEND;TZID=America/Chicago:20261223T150000
@@ -342,8 +333,8 @@ DTSTART;TZID=America/Chicago:20270113T190000
 DTEND;TZID=America/Chicago:20270113T210000
 SUMMARY:Dave Chappelle @ Pabst Theater
 LOCATION:Pabst Theater\, Downtown
-DESCRIPTION:Tickets: https://www.pabsttheatergroup.com/events/detail/dave-chappelle-2027
-URL:https://www.pabsttheatergroup.com/events/detail/dave-chappelle-2027
+DESCRIPTION:Tickets: https://seatgeek.com/dave-chappelle-tickets/comedy/2027-01-13-7-pm/19112334
+URL:https://seatgeek.com/dave-chappelle-tickets/comedy/2027-01-13-7-pm/19112334
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-20:00-DaveMatthewsTributeBandTheArgo@theconfluence
@@ -526,15 +517,6 @@ DESCRIPTION:Tickets: https://www.ticketweb.com/event/adrienne-iapalucci-shank-ha
 URL:https://www.ticketweb.com/event/adrienne-iapalucci-shank-hall-tickets/15082643
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-17-20:00-RebirthBrassBandTheRaveEaglesClub@theconfluence
-DTSTART;TZID=America/Chicago:20270117T200000
-DTEND;TZID=America/Chicago:20270117T220000
-SUMMARY:Rebirth Brass Band @ The Rave / Eagles Club
-LOCATION:The Rave / Eagles Club\, Westown
-DESCRIPTION:Tickets: https://seatgeek.com/rebirth-brass-band-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-17-8-pm/concert/18865242
-URL:https://seatgeek.com/rebirth-brass-band-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-17-8-pm/concert/18865242
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-17-20:00-TheLastRevelVivarium@theconfluence
 DTSTART;TZID=America/Chicago:20270117T200000
 DTEND;TZID=America/Chicago:20270117T220000
@@ -542,6 +524,15 @@ SUMMARY:The Last Revel @ Vivarium
 LOCATION:Vivarium\, East Side
 DESCRIPTION:Tickets: https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124
 URL:https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-20:00-RebirthBrassBandTheRaveEaglesClub@theconfluence
+DTSTART;TZID=America/Chicago:20270117T200000
+DTEND;TZID=America/Chicago:20270117T220000
+SUMMARY:Rebirth Brass Band @ The Rave / Eagles Club
+LOCATION:The Rave / Eagles Club\, Westown
+DESCRIPTION:Tickets: https://seatgeek.com/rebirth-brass-band-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-17-8-pm/concert/18865242
+URL:https://seatgeek.com/rebirth-brass-band-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-01-17-8-pm/concert/18865242
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-17-20:00-MorningTrainATributetoJohnPrine18TheArgo@theconfluence
@@ -1084,15 +1075,6 @@ DESCRIPTION:Tickets: https://www.ticketweb.com/event/buster-daizy-route-20-ticke
 URL:https://www.ticketweb.com/event/buster-daizy-route-20-tickets/15084503?REFERRAL_ID=tmfeed
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-06-19:30-BennyBenackIIISharonLynneWilsonCenterfor@theconfluence
-DTSTART;TZID=America/Chicago:20270206T193000
-DTEND;TZID=America/Chicago:20270206T213000
-SUMMARY:Benny Benack III @ Sharon Lynne Wilson Center for the Arts
-LOCATION:Sharon Lynne Wilson Center for the Arts\, Brookfield
-DESCRIPTION:Tickets: https://seatgeek.com/benny-benack-iii-tickets/brookfield-wisconsin-sharon-lynne-wilson-center-for-the-arts-2027-02-06-7-30-pm/concert/18729339
-URL:https://seatgeek.com/benny-benack-iii-tickets/brookfield-wisconsin-sharon-lynne-wilson-center-for-the-arts-2027-02-06-7-30-pm/concert/18729339
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-02-06-19:30-TammyPescatelliSouthMilwaukeePerformingA@theconfluence
 DTSTART;TZID=America/Chicago:20270206T193000
 DTEND;TZID=America/Chicago:20270206T213000
@@ -1100,6 +1082,15 @@ SUMMARY:Tammy Pescatelli @ South Milwaukee Performing Arts Center
 LOCATION:South Milwaukee Performing Arts Center\, South Milwaukee
 DESCRIPTION:Tickets: https://seatgeek.com/tammy-pescatelli-tickets/comedy/2027-02-06-7-30-pm/18885958
 URL:https://seatgeek.com/tammy-pescatelli-tickets/comedy/2027-02-06-7-30-pm/18885958
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-19:30-BennyBenackIIISharonLynneWilsonCenterfor@theconfluence
+DTSTART;TZID=America/Chicago:20270206T193000
+DTEND;TZID=America/Chicago:20270206T213000
+SUMMARY:Benny Benack III @ Sharon Lynne Wilson Center for the Arts
+LOCATION:Sharon Lynne Wilson Center for the Arts\, Brookfield
+DESCRIPTION:Tickets: https://seatgeek.com/benny-benack-iii-tickets/brookfield-wisconsin-sharon-lynne-wilson-center-for-the-arts-2027-02-06-7-30-pm/concert/18729339
+URL:https://seatgeek.com/benny-benack-iii-tickets/brookfield-wisconsin-sharon-lynne-wilson-center-for-the-arts-2027-02-06-7-30-pm/concert/18729339
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-20:00-GregoryAlanIsakovMillerHighLifeTheatre@theconfluence
@@ -1282,15 +1273,6 @@ DESCRIPTION:Tickets: https://www.ticketweb.com/event/margaret-cho-milwaukee-impr
 URL:https://www.ticketweb.com/event/margaret-cho-milwaukee-improv-main-room-tickets/14327294
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-12-19:30-AriesSpearsLandmarkCreditUnionLive@theconfluence
-DTSTART;TZID=America/Chicago:20270212T193000
-DTEND;TZID=America/Chicago:20270212T213000
-SUMMARY:Aries Spears @ Landmark Credit Union Live
-LOCATION:Landmark Credit Union Live\, Milwaukee
-DESCRIPTION:Tickets: https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098
-URL:https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-02-12-19:30-JayLenoPabstTheater@theconfluence
 DTSTART;TZID=America/Chicago:20270212T193000
 DTEND;TZID=America/Chicago:20270212T213000
@@ -1298,6 +1280,15 @@ SUMMARY:Jay Leno @ Pabst Theater
 LOCATION:Pabst Theater\, Downtown
 DESCRIPTION:Tickets: https://seatgeek.com/jay-leno-tickets/comedy/2027-02-12-7-30-pm/18787004
 URL:https://seatgeek.com/jay-leno-tickets/comedy/2027-02-12-7-30-pm/18787004
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-19:30-AriesSpearsLandmarkCreditUnionLive@theconfluence
+DTSTART;TZID=America/Chicago:20270212T193000
+DTEND;TZID=America/Chicago:20270212T213000
+SUMMARY:Aries Spears @ Landmark Credit Union Live
+LOCATION:Landmark Credit Union Live\, Milwaukee
+DESCRIPTION:Tickets: https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098
+URL:https://seatgeek.com/aries-spears-tickets/comedy/2027-02-12-7-30-pm/18535098
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-20:00-JoeBonamassaRiversideTheater@theconfluence
@@ -1390,15 +1381,6 @@ DESCRIPTION:Tickets: https://seatgeek.com/hol-tickets/milwaukee-wisconsin-the-ra
 URL:https://seatgeek.com/hol-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-02-13-8-pm/concert/18871117
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-13-20:00-AfterTheLoveHasGone2PabstTheater@theconfluence
-DTSTART;TZID=America/Chicago:20270213T200000
-DTEND;TZID=America/Chicago:20270213T220000
-SUMMARY:After The Love Has Gone 2 @ Pabst Theater
-LOCATION:Pabst Theater\, Downtown
-DESCRIPTION:Tickets: https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289
-URL:https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-02-13-20:00-JumpVanHalenExperienceTheArgo@theconfluence
 DTSTART;TZID=America/Chicago:20270213T200000
 DTEND;TZID=America/Chicago:20270213T220000
@@ -1415,6 +1397,15 @@ SUMMARY:JUMP: America's Van Halen Experience @ The Argo
 LOCATION:The Argo\, Whitefish Bay
 DESCRIPTION:Tickets: https://www.eventbrite.com/e/jump-americas-van-halen-experience-tickets-2000653824445
 URL:https://www.eventbrite.com/e/jump-americas-van-halen-experience-tickets-2000653824445
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-20:00-AfterTheLoveHasGone2PabstTheater@theconfluence
+DTSTART;TZID=America/Chicago:20270213T200000
+DTEND;TZID=America/Chicago:20270213T220000
+SUMMARY:After The Love Has Gone 2 @ Pabst Theater
+LOCATION:Pabst Theater\, Downtown
+DESCRIPTION:Tickets: https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289
+URL:https://seatgeek.com/after-the-love-has-gone-2-tickets/milwaukee-wisconsin-pabst-theater-2027-02-13-8-pm/concert/18870289
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-15-19:30-That1GuyShankHall@theconfluence
@@ -1550,6 +1541,15 @@ SUMMARY:SHAHERI @ X-Ray Arcade
 LOCATION:X-Ray Arcade\, Cudahy
 DESCRIPTION:Tickets: https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243
 URL:https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-20:00-BadMomzofComedyVivarium@theconfluence
+DTSTART;TZID=America/Chicago:20270219T200000
+DTEND;TZID=America/Chicago:20270219T220000
+SUMMARY:Bad Momz of Comedy @ Vivarium
+LOCATION:Vivarium\, East Side
+DESCRIPTION:Tickets: https://seatgeek.com/bad-momz-of-comedy-tickets/comedy/2027-02-19-8-pm/19120689
+URL:https://seatgeek.com/bad-momz-of-comedy-tickets/comedy/2027-02-19-8-pm/19120689
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-10:00-MamaTriedMotorcycleShowTheRaveEaglesClub@theconfluence
@@ -1750,15 +1750,6 @@ DESCRIPTION:Tickets: https://seatgeek.com/mccoy-moore-tickets/milwaukee-wisconsi
 URL:https://seatgeek.com/mccoy-moore-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-02-26-8-pm/concert/18725445
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-26-20:00-TwinTempleTurnerHallBallroom@theconfluence
-DTSTART;TZID=America/Chicago:20270226T200000
-DTEND;TZID=America/Chicago:20270226T220000
-SUMMARY:Twin Temple @ Turner Hall Ballroom
-LOCATION:Turner Hall Ballroom\, Westown
-DESCRIPTION:Tickets: https://seatgeek.com/twin-temple-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-26-8-pm/concert/18762192
-URL:https://seatgeek.com/twin-temple-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-26-8-pm/concert/18762192
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-02-26-20:00-DoomGongVivarium@theconfluence
 DTSTART;TZID=America/Chicago:20270226T200000
 DTEND;TZID=America/Chicago:20270226T220000
@@ -1775,6 +1766,15 @@ SUMMARY:Slothrust @ X-Ray Arcade
 LOCATION:X-Ray Arcade\, Cudahy
 DESCRIPTION:Tickets: https://seatgeek.com/slothrust-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-26-8-pm/concert/19050336
 URL:https://seatgeek.com/slothrust-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-26-8-pm/concert/19050336
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-20:00-TwinTempleTurnerHallBallroom@theconfluence
+DTSTART;TZID=America/Chicago:20270226T200000
+DTEND;TZID=America/Chicago:20270226T220000
+SUMMARY:Twin Temple @ Turner Hall Ballroom
+LOCATION:Turner Hall Ballroom\, Westown
+DESCRIPTION:Tickets: https://seatgeek.com/twin-temple-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-26-8-pm/concert/18762192
+URL:https://seatgeek.com/twin-temple-tickets/milwaukee-wisconsin-turner-hall-ballroom-2027-02-26-8-pm/concert/18762192
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-14:00-SesameStreetLiveElmosGotTheMovesMillerHi@theconfluence
@@ -1858,13 +1858,13 @@ DESCRIPTION:Tickets: https://www.ticketweb.com/event/terrapin-flyer-shank-hall-t
 URL:https://www.ticketweb.com/event/terrapin-flyer-shank-hall-tickets/15082983
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-27-20:00-CorduroyCadetsTheArgo@theconfluence
+UID:2027-02-27-20:00-MattFriendTurnerHallBallroom@theconfluence
 DTSTART;TZID=America/Chicago:20270227T200000
 DTEND;TZID=America/Chicago:20270227T220000
-SUMMARY:Corduroy Cadets @ The Argo
-LOCATION:The Argo\, Whitefish Bay
-DESCRIPTION:Tickets: https://www.eventbrite.com/e/corduroy-cadets-live-in-concert-tickets-2004446400141
-URL:https://www.eventbrite.com/e/corduroy-cadets-live-in-concert-tickets-2004446400141
+SUMMARY:Matt Friend @ Turner Hall Ballroom
+LOCATION:Turner Hall Ballroom\, Westown
+DESCRIPTION:Tickets: https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253
+URL:https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-20:00-ThePrinceExperiencePabstTheater@theconfluence
@@ -1876,13 +1876,13 @@ DESCRIPTION:Tickets: https://seatgeek.com/the-prince-experience-tickets/milwauke
 URL:https://seatgeek.com/the-prince-experience-tickets/milwaukee-wisconsin-pabst-theater-2027-02-27-8-pm/concert/18876266
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-27-20:00-MattFriendTurnerHallBallroom@theconfluence
+UID:2027-02-27-20:00-CorduroyCadetsTheArgo@theconfluence
 DTSTART;TZID=America/Chicago:20270227T200000
 DTEND;TZID=America/Chicago:20270227T220000
-SUMMARY:Matt Friend @ Turner Hall Ballroom
-LOCATION:Turner Hall Ballroom\, Westown
-DESCRIPTION:Tickets: https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253
-URL:https://seatgeek.com/matt-friend-tickets/comedy/2027-02-27-8-pm/18793253
+SUMMARY:Corduroy Cadets @ The Argo
+LOCATION:The Argo\, Whitefish Bay
+DESCRIPTION:Tickets: https://www.eventbrite.com/e/corduroy-cadets-live-in-concert-tickets-2004446400141
+URL:https://www.eventbrite.com/e/corduroy-cadets-live-in-concert-tickets-2004446400141
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-18:00-BENBANKASONTHINICEMilwaukeeImprov@theconfluence
@@ -1894,15 +1894,6 @@ DESCRIPTION:Tickets: https://www.ticketweb.com/event/ben-bankas-on-thin-ice-milw
 URL:https://www.ticketweb.com/event/ben-bankas-on-thin-ice-milwaukee-improv-main-room-tickets/14255094
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-28-19:00-MikeViolaXRayArcade@theconfluence
-DTSTART;TZID=America/Chicago:20270228T190000
-DTEND;TZID=America/Chicago:20270228T210000
-SUMMARY:Mike Viola @ X-Ray Arcade
-LOCATION:X-Ray Arcade\, Cudahy
-DESCRIPTION:Tickets: https://seatgeek.com/mike-viola-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-28-7-pm/concert/18827507
-URL:https://seatgeek.com/mike-viola-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-28-7-pm/concert/18827507
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-02-28-19:00-LiquidStrangerMiramarTheatre@theconfluence
 DTSTART;TZID=America/Chicago:20270228T190000
 DTEND;TZID=America/Chicago:20270228T210000
@@ -1910,6 +1901,15 @@ SUMMARY:Liquid Stranger @ Miramar Theatre
 LOCATION:Miramar Theatre\, Milwaukee
 DESCRIPTION:With Sully\, Twopercent. Tickets: https://seatgeek.com/liquid-stranger-tickets/milwaukee-wisconsin-miramar-theatre-milwaukee-2027-02-28-7-pm/concert/18748436
 URL:https://seatgeek.com/liquid-stranger-tickets/milwaukee-wisconsin-miramar-theatre-milwaukee-2027-02-28-7-pm/concert/18748436
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-19:00-MikeViolaXRayArcade@theconfluence
+DTSTART;TZID=America/Chicago:20270228T190000
+DTEND;TZID=America/Chicago:20270228T210000
+SUMMARY:Mike Viola @ X-Ray Arcade
+LOCATION:X-Ray Arcade\, Cudahy
+DESCRIPTION:Tickets: https://seatgeek.com/mike-viola-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-28-7-pm/concert/18827507
+URL:https://seatgeek.com/mike-viola-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-28-7-pm/concert/18827507
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-19:30-TheCriticalsCactusClub@theconfluence
@@ -2020,15 +2020,6 @@ DESCRIPTION:Tickets: https://www.ticketweb.com/event/josh-rouse-shank-hall-ticke
 URL:https://www.ticketweb.com/event/josh-rouse-shank-hall-tickets/14453194
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-05-20:00-HyryderVivarium@theconfluence
-DTSTART;TZID=America/Chicago:20270305T200000
-DTEND;TZID=America/Chicago:20270305T220000
-SUMMARY:Hyryder @ Vivarium
-LOCATION:Vivarium\, East Side
-DESCRIPTION:Tickets: https://seatgeek.com/hyryder-tickets/milwaukee-wisconsin-vivarium-2027-03-05-8-pm/concert/18526580
-URL:https://seatgeek.com/hyryder-tickets/milwaukee-wisconsin-vivarium-2027-03-05-8-pm/concert/18526580
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-03-05-20:00-HaydenCoffmanTheRaveEaglesClub@theconfluence
 DTSTART;TZID=America/Chicago:20270305T200000
 DTEND;TZID=America/Chicago:20270305T220000
@@ -2036,6 +2027,15 @@ SUMMARY:Hayden Coffman @ The Rave / Eagles Club
 LOCATION:The Rave / Eagles Club\, Westown
 DESCRIPTION:Tickets: https://seatgeek.com/hayden-coffman-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-05-8-pm/concert/19027562
 URL:https://seatgeek.com/hayden-coffman-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-05-8-pm/concert/19027562
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-20:00-HyryderVivarium@theconfluence
+DTSTART;TZID=America/Chicago:20270305T200000
+DTEND;TZID=America/Chicago:20270305T220000
+SUMMARY:Hyryder @ Vivarium
+LOCATION:Vivarium\, East Side
+DESCRIPTION:Tickets: https://seatgeek.com/hyryder-tickets/milwaukee-wisconsin-vivarium-2027-03-05-8-pm/concert/18526580
+URL:https://seatgeek.com/hyryder-tickets/milwaukee-wisconsin-vivarium-2027-03-05-8-pm/concert/18526580
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-20:00-The1985Totally80sMixtapeLIVE18TheArgo@theconfluence
@@ -2398,6 +2398,15 @@ DESCRIPTION:Tickets: https://seatgeek.com/gaelic-storm-tickets/milwaukee-wiscons
 URL:https://seatgeek.com/gaelic-storm-tickets/milwaukee-wisconsin-pabst-theater-2027-03-17-8-pm/music-festival/18736454
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-03-18-18:00-SoulcageFalconBowl@theconfluence
+DTSTART;TZID=America/Chicago:20270318T180000
+DTEND;TZID=America/Chicago:20270318T200000
+SUMMARY:Soulcage @ Falcon Bowl
+LOCATION:Falcon Bowl\, Milwaukee
+DESCRIPTION:Tickets: https://seatgeek.com/soulcage-tickets/milwaukee-wisconsin-falcon-bowl-2027-03-18-6-pm/concert/19120528
+URL:https://seatgeek.com/soulcage-tickets/milwaukee-wisconsin-falcon-bowl-2027-03-18-6-pm/concert/19120528
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-18-19:00-AreYouGarbageMilwaukeeImprov@theconfluence
 DTSTART;TZID=America/Chicago:20270318T190000
 DTEND;TZID=America/Chicago:20270318T210000
@@ -2506,15 +2515,6 @@ DESCRIPTION:Tickets: https://seatgeek.com/the-body-tickets/milwaukee-wisconsin-c
 URL:https://seatgeek.com/the-body-tickets/milwaukee-wisconsin-cactus-club-2027-03-20-6-30-pm/concert/18804676
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-03-20-19:00-BillBurrRiversideTheater@theconfluence
-DTSTART;TZID=America/Chicago:20270320T190000
-DTEND;TZID=America/Chicago:20270320T210000
-SUMMARY:Bill Burr @ Riverside Theater
-LOCATION:Riverside Theater\, Downtown
-DESCRIPTION:Tickets: https://seatgeek.com/bill-burr-tickets/comedy/2027-03-20-7-pm/19080986
-URL:https://seatgeek.com/bill-burr-tickets/comedy/2027-03-20-7-pm/19080986
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-03-20-19:00-YachtHouseTheRaveEaglesClub@theconfluence
 DTSTART;TZID=America/Chicago:20270320T190000
 DTEND;TZID=America/Chicago:20270320T210000
@@ -2522,6 +2522,15 @@ SUMMARY:Yacht House @ The Rave / Eagles Club
 LOCATION:The Rave / Eagles Club\, Westown
 DESCRIPTION:Tickets: https://seatgeek.com/yacht-house-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-20-7-pm/concert/19051856
 URL:https://seatgeek.com/yacht-house-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-20-7-pm/concert/19051856
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-19:00-BillBurrRiversideTheater@theconfluence
+DTSTART;TZID=America/Chicago:20270320T190000
+DTEND;TZID=America/Chicago:20270320T210000
+SUMMARY:Bill Burr @ Riverside Theater
+LOCATION:Riverside Theater\, Downtown
+DESCRIPTION:Tickets: https://seatgeek.com/bill-burr-tickets/comedy/2027-03-20-7-pm/19080986
+URL:https://seatgeek.com/bill-burr-tickets/comedy/2027-03-20-7-pm/19080986
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-20:00-FluffyShankHall@theconfluence
@@ -3172,15 +3181,6 @@ DESCRIPTION:Tickets: https://seatgeek.com/jo-koy-tickets/comedy/2027-04-10-8-pm/
 URL:https://seatgeek.com/jo-koy-tickets/comedy/2027-04-10-8-pm/18592244
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-04-10-20:00-GweniferRaymondTheArgo@theconfluence
-DTSTART;TZID=America/Chicago:20270410T200000
-DTEND;TZID=America/Chicago:20270410T220000
-SUMMARY:Gwenifer Raymond @ The Argo
-LOCATION:The Argo\, Whitefish Bay
-DESCRIPTION:With Beefheart & McQuinn. Tickets: https://www.eventbrite.com/e/gwenifer-raymond-w-beefheart-mcquinn-tickets-2004725325414
-URL:https://www.eventbrite.com/e/gwenifer-raymond-w-beefheart-mcquinn-tickets-2004725325414
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-04-10-20:00-ArmchairBoogieTheArgo@theconfluence
 DTSTART;TZID=America/Chicago:20270410T200000
 DTEND;TZID=America/Chicago:20270410T220000
@@ -3188,6 +3188,15 @@ SUMMARY:Armchair Boogie @ The Argo
 LOCATION:The Argo\, Whitefish Bay
 DESCRIPTION:Tickets: https://www.eventbrite.com/e/armchair-boogie-tickets-2006236813315
 URL:https://www.eventbrite.com/e/armchair-boogie-tickets-2006236813315
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-10-20:00-GweniferRaymondTheArgo@theconfluence
+DTSTART;TZID=America/Chicago:20270410T200000
+DTEND;TZID=America/Chicago:20270410T220000
+SUMMARY:Gwenifer Raymond @ The Argo
+LOCATION:The Argo\, Whitefish Bay
+DESCRIPTION:With Beefheart & McQuinn. Tickets: https://www.eventbrite.com/e/gwenifer-raymond-w-beefheart-mcquinn-tickets-2004725325414
+URL:https://www.eventbrite.com/e/gwenifer-raymond-w-beefheart-mcquinn-tickets-2004725325414
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-11-19:00-GravityThreeWickedVoicesSharonLynneWilso@theconfluence
@@ -3431,6 +3440,24 @@ SUMMARY:The Interrupters @ The Rave / Eagles Club
 LOCATION:The Rave / Eagles Club\, Westown
 DESCRIPTION:Tickets: https://seatgeek.com/the-interrupters-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-04-20-7-pm/concert/18613759
 URL:https://seatgeek.com/the-interrupters-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-04-20-7-pm/concert/18613759
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-21-19:00-TheAnswerisMurder2TriviaNightMeetsMurder@theconfluence
+DTSTART;TZID=America/Chicago:20270421T190000
+DTEND;TZID=America/Chicago:20270421T210000
+SUMMARY:The Answer is Murder 2: Trivia Night Meets Murder Mystery @ Milwaukee Improv
+LOCATION:Milwaukee Improv\, Brookfield
+DESCRIPTION:Tickets: https://www.ticketweb.com/event/the-answer-is-murder-2-milwaukee-improv-main-room-tickets/14346514
+URL:https://www.ticketweb.com/event/the-answer-is-murder-2-milwaukee-improv-main-room-tickets/14346514
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-21-19:30-SomewhereMilwaukeeRepertoryTheater@theconfluence
+DTSTART;TZID=America/Chicago:20270421T193000
+DTEND;TZID=America/Chicago:20270421T213000
+SUMMARY:Somewhere @ Milwaukee Repertory Theater
+LOCATION:Milwaukee Repertory Theater\, Milwaukee
+DESCRIPTION:Tickets: https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-21-7-30-pm/concert/18910677
+URL:https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-21-7-30-pm/concert/18910677
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-20:00-WeThreeSheLeftForAmericaTourFlightTwoThe@theconfluence
