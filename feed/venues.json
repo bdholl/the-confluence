@@ -139,6 +139,13 @@
     "postal": "53203",
     "source": "seatgeek"
   },
+  "Oak Creek Assembly of God": {
+    "street": "7311 South 13th Street",
+    "city": "Oak Creek",
+    "region": "WI",
+    "postal": "53154",
+    "source": "seatgeek"
+  },
   "Oconomowoc Arts Center": {
     "street": "641 East Forest Street",
     "city": "Oconomowoc",
@@ -210,11 +217,11 @@
     "source": "seatgeek"
   },
   "The Argo": {
-    "street": "334 East Silver Spring Drive",
+    "street": "334 E Silver Spring Dr",
     "city": "Whitefish Bay",
     "region": "WI",
     "postal": "53217",
-    "source": "argo"
+    "source": "ticketmaster"
   },
   "The Bend Theater": {
     "street": "125 N Main St",
