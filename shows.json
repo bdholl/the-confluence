@@ -1,157 +1,6 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "shows": [
-    {
-      "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-26",
-      "time": "11:00",
-      "title": "How the Grinch Stole Christmas",
-      "support": null,
-      "venue": "Todd Wehr Theater at Marcus Center",
-      "hood": "Milwaukee",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70Oox",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A70Oox"
-        }
-      ],
-      "times": [
-        "11:00",
-        "14:00"
-      ],
-      "slug": "how-the-grinch-stole-christmas-2026-12-26"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/4d4/d963b745-c842-4a74-8678-58e1508774d4_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-26",
-      "time": "13:00",
-      "title": "Bluey's Big Play",
-      "support": null,
-      "venue": "Miller High Life Theatre",
-      "hood": "Westown",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xv4S",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xv4S"
-        }
-      ],
-      "slug": "bluey-s-big-play-2026-12-26"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/e8b/b5409ed1-4af0-44a7-bccd-83fef3b0ae8b_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-26",
-      "time": "15:00",
-      "title": "Trans-Siberian Orchestra",
-      "support": null,
-      "venue": "Fiserv Forum",
-      "hood": "Deer District",
-      "genre": "rock",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-milwaukee-wisconsin-12-26-2026/event/07006511DA5B60C1",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-milwaukee-wisconsin-12-26-2026/event/07006511DA5B60C1"
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/trans-siberian-orchestra-tickets/milwaukee-wisconsin-fiserv-forum-2026-12-26-3-pm/concert/18573505"
-        }
-      ],
-      "times": [
-        "15:00",
-        "19:30"
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/70/c4/cd70c456-dacc-58a9-f389-5b7ceb18ae91/mzaf_7116838988915665212.plus.aac.p.m4a",
-        "track": "Christmas / Sarajevo 12/24 (Instrumental)",
-        "artist": "Trans-Siberian Orchestra",
-        "kind": "Holiday"
-      },
-      "slug": "trans-siberian-orchestra-2026-12-26"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/247/694df156-67e4-43ed-a8d0-8aded28d3247_1240861_RETINA_PORTRAIT_16_9.jpg",
-      "price": 5,
-      "date": "2026-12-26",
-      "time": "18:30",
-      "title": "Jackie Kashian",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/jackie-kashian-milwaukee-improv-main-room-tickets/14997943",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/jackie-kashian-milwaukee-improv-main-room-tickets/14997943",
-          "price": 5
-        },
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/jackie-kashian-tickets/comedy/2026-12-26-6-30-pm/18830389"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/1e/e6/2c1ee63f-263b-68bf-d74e-d9a258810564/mzaf_13844964300980441171.plus.aac.p.m4a",
-        "track": "Indian Casino",
-        "artist": "Jackie Kashian",
-        "kind": "Standup Comedy"
-      },
-      "slug": "jackie-kashian-2026-12-26"
-    },
-    {
-      "img": "https://i.ticketweb.com/i/00/12/96/02/04_Edp.jpg?v=3",
-      "price": 24.96,
-      "date": "2026-12-26",
-      "time": "20:00",
-      "title": "No Can Do A Tribute To The Music Of Daryl Hall & John Oates",
-      "support": null,
-      "venue": "Shank Hall",
-      "hood": "East Side",
-      "genre": "pop",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/no-can-do-a-tribute-shank-hall-tickets/14243844",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/no-can-do-a-tribute-shank-hall-tickets/14243844",
-          "price": 24.96
-        }
-      ],
-      "slug": "no-can-do-a-tribute-to-the-music-of-daryl-hall-and-john-2026-12-26"
-    },
-    {
-      "img": "https://s1.ticketm.net/dam/a/4d4/d963b745-c842-4a74-8678-58e1508774d4_RETINA_PORTRAIT_16_9.jpg",
-      "date": "2026-12-27",
-      "time": "10:00",
-      "title": "Bluey's Big Play",
-      "support": null,
-      "venue": "Miller High Life Theatre",
-      "hood": "Westown",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xv4g",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xv4g"
-        }
-      ],
-      "times": [
-        "10:00",
-        "13:00",
-        "16:00"
-      ],
-      "slug": "bluey-s-big-play-2026-12-27"
-    },
     {
       "img": "https://s1.ticketm.net/dam/a/29e/036279a7-0ace-475c-b946-72b177bb029e_RETINA_PORTRAIT_16_9.jpg",
       "date": "2026-12-27",
@@ -174,6 +23,29 @@
         "16:00"
       ],
       "slug": "how-the-grinch-stole-christmas-2026-12-27"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/4d4/d963b745-c842-4a74-8678-58e1508774d4_RETINA_PORTRAIT_16_9.jpg",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "title": "Bluey's Big Play",
+      "support": null,
+      "venue": "Miller High Life Theatre",
+      "hood": "Westown",
+      "genre": "comedy",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xv4V",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7xv4V"
+        }
+      ],
+      "times": [
+        "13:00",
+        "16:00"
+      ],
+      "slug": "bluey-s-big-play-2026-12-27"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/247/694df156-67e4-43ed-a8d0-8aded28d3247_1240861_RETINA_PORTRAIT_16_9.jpg",
@@ -4053,24 +3925,6 @@
     {
       "date": "2027-02-19",
       "time": "20:00",
-      "title": "SHAHERI",
-      "support": null,
-      "venue": "X-Ray Arcade",
-      "hood": "Cudahy",
-      "genre": "other",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243"
-        }
-      ],
-      "slug": "shaheri-2027-02-19"
-    },
-    {
-      "date": "2027-02-19",
-      "time": "20:00",
       "title": "Adrien Nunez",
       "support": null,
       "venue": "The Rave / Eagles Club",
@@ -4091,6 +3945,24 @@
         "kind": "Country"
       },
       "slug": "adrien-nunez-2027-02-19"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "20:00",
+      "title": "SHAHERI",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/shaheri-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-19-8-pm/concert/18857243"
+        }
+      ],
+      "slug": "shaheri-2027-02-19"
     },
     {
       "date": "2027-02-19",
@@ -9740,6 +9612,73 @@
         }
       ],
       "slug": "ista-2027-04-24"
+    },
+    {
+      "date": "2027-04-25",
+      "time": "14:00",
+      "title": "Somewhere",
+      "support": null,
+      "venue": "Milwaukee Repertory Theater",
+      "hood": "Milwaukee",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-25-2-pm/concert/18910690",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-25-2-pm/concert/18910690"
+        }
+      ],
+      "slug": "somewhere-2027-04-25"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/a4d/5bf4e4ab-76c9-48df-bebd-ef9d6c872a4d_RETINA_PORTRAIT_16_9.jpg",
+      "price": 32.39,
+      "date": "2027-04-25",
+      "time": "18:00",
+      "title": "Felipe Esparza",
+      "support": null,
+      "venue": "Milwaukee Improv",
+      "hood": "Brookfield",
+      "genre": "comedy",
+      "ticketer": "Ticketmaster",
+      "url": "https://www.ticketweb.com/event/felipe-esparza-laughter-will-save-milwaukee-improv-main-room-tickets/14357424",
+      "offers": [
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketweb.com/event/felipe-esparza-laughter-will-save-milwaukee-improv-main-room-tickets/14357424",
+          "price": 32.39
+        },
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/felipe-esparza-tickets/comedy/2027-04-25-6-pm/18830362"
+        }
+      ],
+      "slug": "felipe-esparza-2027-04-25"
+    },
+    {
+      "date": "2027-04-25",
+      "time": "19:30",
+      "title": "Slow Crush",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "indie",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/slow-crush-tickets/cudahy-wisconsin-x-ray-arcade-2027-04-25-7-30-pm/concert/18827501",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/slow-crush-tickets/cudahy-wisconsin-x-ray-arcade-2027-04-25-7-30-pm/concert/18827501"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/85/2f/a5852f72-9e3e-abeb-99c2-47b202f0c71f/mzaf_911794725934090066.plus.aac.p.m4a",
+        "track": "Glow",
+        "artist": "Slow Crush",
+        "kind": "Alternative"
+      },
+      "slug": "slow-crush-2027-04-25"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191450474%2F285524009645%2F1%2Foriginal.20260819-184150?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=82f1104e65141a94a210e3d8b32b1338",
