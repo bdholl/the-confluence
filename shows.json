@@ -1,51 +1,6 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "shows": [
-    {
-      "img": "https://i.ticketweb.com/i/00/13/03/67/34_Edp.jpg?v=4",
-      "price": 0,
-      "date": "2026-12-29",
-      "time": "19:00",
-      "title": "Two Cents Tuesday (Main Room)",
-      "support": null,
-      "venue": "Milwaukee Improv",
-      "hood": "Brookfield",
-      "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/two-cents-tuesday-main-room-milwaukee-improv-main-room-tickets/14320044",
-      "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/two-cents-tuesday-main-room-milwaukee-improv-main-room-tickets/14320044",
-          "price": 0
-        }
-      ],
-      "slug": "two-cents-tuesday-main-room-2026-12-29"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "19:00",
-      "title": "Spafford",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "rock",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/spafford-tickets/milwaukee-wisconsin-vivarium-2026-12-29-7-pm/concert/18526576",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/spafford-tickets/milwaukee-wisconsin-vivarium-2026-12-29-7-pm/concert/18526576"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/b8/a0/76b8a01d-463b-ce18-3f7a-58a08d34d898/mzaf_13382820782255863293.plus.aac.p.m4a",
-        "track": "Leave the Light On",
-        "artist": "Spafford",
-        "kind": "Rock"
-      },
-      "slug": "spafford-2026-12-29"
-    },
     {
       "date": "2026-12-30",
       "time": "19:00",
@@ -399,7 +354,7 @@
       "slug": "charles-mcbee-2027-01-08"
     },
     {
-      "img": "https://i.ticketweb.com/i/00/13/65/83/43_Edp.jpg?v=5",
+      "img": "https://i.ticketweb.com/i/00/13/65/83/43_Edp.jpg?v=6",
       "price": 24.96,
       "date": "2027-01-08",
       "time": "20:00",
@@ -616,6 +571,10 @@
           "src": "SeatGeek",
           "url": "https://seatgeek.com/dave-chappelle-tickets/comedy/2027-01-14-7-pm/19113866"
         }
+      ],
+      "times": [
+        "19:00",
+        "22:00"
       ],
       "preview": {
         "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ec/b4/e7ecb460-b52f-fc2c-949c-b3cc66fc9b27/mzaf_2582673447361673814.plus.aac.p.m4a",
@@ -1076,30 +1035,6 @@
     {
       "date": "2027-01-17",
       "time": "20:00",
-      "title": "The Last Revel",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "festival",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124"
-        }
-      ],
-      "preview": {
-        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/c2/2f/67c22f21-3312-8a07-3dea-ad5bec3fe397/mzaf_1546078836429492975.plus.aac.p.m4a",
-        "track": "Engine Trouble",
-        "artist": "The Last Revel",
-        "kind": "Singer/Songwriter"
-      },
-      "slug": "the-last-revel-2027-01-17"
-    },
-    {
-      "date": "2027-01-17",
-      "time": "20:00",
       "title": "Rebirth Brass Band",
       "support": null,
       "venue": "The Rave / Eagles Club",
@@ -1120,6 +1055,30 @@
         "kind": "Jazz"
       },
       "slug": "rebirth-brass-band-2027-01-17"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "20:00",
+      "title": "The Last Revel",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "festival",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/the-last-revel-tickets/milwaukee-wisconsin-vivarium-2027-01-17-8-pm/music-festival/18832124"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/c2/2f/67c22f21-3312-8a07-3dea-ad5bec3fe397/mzaf_1546078836429492975.plus.aac.p.m4a",
+        "track": "Engine Trouble",
+        "artist": "The Last Revel",
+        "kind": "Singer/Songwriter"
+      },
+      "slug": "the-last-revel-2027-01-17"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199925062%2F285524009645%2F1%2Foriginal.20261216-192555?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0e1aaee71224c0901075155f1690ca0f",
@@ -1227,8 +1186,6 @@
       "slug": "boys-of-fall-2027-01-21"
     },
     {
-      "img": "https://s1.ticketm.net/dam/a/7cc/5822d04f-2a7b-4279-a63a-1fe32c3107cc_RETINA_PORTRAIT_16_9.jpg",
-      "price": 64.03,
       "date": "2027-01-21",
       "time": "19:00",
       "title": "Russell Peters",
@@ -1236,14 +1193,9 @@
       "venue": "Milwaukee Improv",
       "hood": "Brookfield",
       "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/russell-peters-milwaukee-improv-main-room-tickets/14982143",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/russell-peters-tickets/comedy/2027-01-21-7-pm/18830391",
       "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/russell-peters-milwaukee-improv-main-room-tickets/14982143",
-          "price": 64.03
-        },
         {
           "src": "SeatGeek",
           "url": "https://seatgeek.com/russell-peters-tickets/comedy/2027-01-21-7-pm/18830391"
@@ -1258,8 +1210,6 @@
       "slug": "russell-peters-2027-01-21"
     },
     {
-      "img": "https://s1.ticketm.net/dam/a/7cc/5822d04f-2a7b-4279-a63a-1fe32c3107cc_RETINA_PORTRAIT_16_9.jpg",
-      "price": 64.03,
       "date": "2027-01-22",
       "time": "19:00",
       "title": "Russell Peters",
@@ -1267,14 +1217,9 @@
       "venue": "Milwaukee Improv",
       "hood": "Brookfield",
       "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/russell-peters-milwaukee-improv-main-room-tickets/14982163",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/russell-peters-tickets/comedy/2027-01-22-7-pm/18830392",
       "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/russell-peters-milwaukee-improv-main-room-tickets/14982163",
-          "price": 64.03
-        },
         {
           "src": "SeatGeek",
           "url": "https://seatgeek.com/russell-peters-tickets/comedy/2027-01-22-7-pm/18830392"
@@ -1455,8 +1400,6 @@
       "slug": "night-2027-01-22"
     },
     {
-      "img": "https://s1.ticketm.net/dam/a/7cc/5822d04f-2a7b-4279-a63a-1fe32c3107cc_RETINA_PORTRAIT_16_9.jpg",
-      "price": 64.03,
       "date": "2027-01-23",
       "time": "18:30",
       "title": "Russell Peters",
@@ -1464,14 +1407,9 @@
       "venue": "Milwaukee Improv",
       "hood": "Brookfield",
       "genre": "comedy",
-      "ticketer": "Ticketmaster",
-      "url": "https://www.ticketweb.com/event/russell-peters-milwaukee-improv-main-room-tickets/14982153",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/russell-peters-tickets/comedy/2027-01-23-6-30-pm/18830305",
       "offers": [
-        {
-          "src": "Ticketmaster",
-          "url": "https://www.ticketweb.com/event/russell-peters-milwaukee-improv-main-room-tickets/14982153",
-          "price": 64.03
-        },
         {
           "src": "SeatGeek",
           "url": "https://seatgeek.com/russell-peters-tickets/comedy/2027-01-23-6-30-pm/18830305"
@@ -1559,7 +1497,7 @@
       "slug": "she-s-crafty-2027-01-23"
     },
     {
-      "img": "https://i.ticketweb.com/i/00/13/09/46/04_Edp.jpg?v=3",
+      "img": "https://i.ticketweb.com/i/00/13/09/46/04_Edp.jpg?v=4",
       "price": 30.37,
       "date": "2027-01-23",
       "time": "20:00",
@@ -3117,6 +3055,24 @@
       "slug": "lil-man-j-2027-02-11"
     },
     {
+      "date": "2027-02-12",
+      "time": "18:30",
+      "title": "The Revival",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/the-revival-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-12-6-30-pm/concert/19135916",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/the-revival-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-12-6-30-pm/concert/19135916"
+        }
+      ],
+      "slug": "the-revival-2027-02-12"
+    },
+    {
       "img": "https://s1.ticketm.net/dam/a/881/853bc405-3922-4368-bed0-127532b30881_RETINA_PORTRAIT_16_9.jpg",
       "price": 38.67,
       "date": "2027-02-12",
@@ -3830,24 +3786,6 @@
     {
       "date": "2027-02-19",
       "time": "20:00",
-      "title": "Bad Momz of Comedy",
-      "support": null,
-      "venue": "Vivarium",
-      "hood": "East Side",
-      "genre": "comedy",
-      "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/bad-momz-of-comedy-tickets/comedy/2027-02-19-8-pm/19120689",
-      "offers": [
-        {
-          "src": "SeatGeek",
-          "url": "https://seatgeek.com/bad-momz-of-comedy-tickets/comedy/2027-02-19-8-pm/19120689"
-        }
-      ],
-      "slug": "bad-momz-of-comedy-2027-02-19"
-    },
-    {
-      "date": "2027-02-19",
-      "time": "20:00",
       "title": "Adrien Nunez",
       "support": null,
       "venue": "The Rave / Eagles Club",
@@ -3886,6 +3824,24 @@
         }
       ],
       "slug": "shaheri-2027-02-19"
+    },
+    {
+      "date": "2027-02-19",
+      "time": "20:00",
+      "title": "Bad Momz of Comedy",
+      "support": null,
+      "venue": "Vivarium",
+      "hood": "East Side",
+      "genre": "comedy",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/bad-momz-of-comedy-tickets/comedy/2027-02-19-8-pm/19120689",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/bad-momz-of-comedy-tickets/comedy/2027-02-19-8-pm/19120689"
+        }
+      ],
+      "slug": "bad-momz-of-comedy-2027-02-19"
     },
     {
       "date": "2027-02-20",
@@ -4060,6 +4016,24 @@
         "kind": "Classical"
       },
       "slug": "yo-yo-ma-2027-02-23"
+    },
+    {
+      "date": "2027-02-23",
+      "time": "19:00",
+      "title": "Hed PE",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/hed-pe-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-23-7-pm/concert/19131948",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/hed-pe-tickets/cudahy-wisconsin-x-ray-arcade-2027-02-23-7-pm/concert/19131948"
+        }
+      ],
+      "slug": "hed-pe-2027-02-23"
     },
     {
       "img": "https://s1.ticketm.net/dam/a/d0c/4429459a-7a75-4e95-899b-955fa0bded0c_RETINA_PORTRAIT_16_9.jpg",
@@ -4881,6 +4855,24 @@
       "slug": "firewind-2027-02-28"
     },
     {
+      "date": "2027-03-01",
+      "time": "18:00",
+      "title": "Ventana",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/ventana-tickets/cudahy-wisconsin-x-ray-arcade-2027-03-01-6-pm/concert/19131945",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/ventana-tickets/cudahy-wisconsin-x-ray-arcade-2027-03-01-6-pm/concert/19131945"
+        }
+      ],
+      "slug": "ventana-2027-03-01"
+    },
+    {
       "img": "https://i.ticketweb.com/i/00/13/67/81/03_Edp.jpg?v=3",
       "price": 35.78,
       "date": "2027-03-01",
@@ -5325,6 +5317,30 @@
     },
     {
       "date": "2027-03-06",
+      "time": "19:30",
+      "title": "Be Your Own Pet",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "indie",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/be-your-own-pet-tickets/cudahy-wisconsin-x-ray-arcade-2027-03-06-7-30-pm/concert/19131946",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/be-your-own-pet-tickets/cudahy-wisconsin-x-ray-arcade-2027-03-06-7-30-pm/concert/19131946"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/4e/e7/be4ee773-7c00-8680-34a3-723c57f85ffb/mzaf_10634926605169000383.plus.aac.p.m4a",
+        "track": "Heart Throb",
+        "artist": "Be Your Own Pet",
+        "kind": "Alternative"
+      },
+      "slug": "be-your-own-pet-2027-03-06"
+    },
+    {
+      "date": "2027-03-06",
       "time": "20:00",
       "title": "underscores",
       "support": null,
@@ -5482,11 +5498,11 @@
       "hood": "Westown",
       "genre": "metal",
       "ticketer": "SeatGeek",
-      "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-09-8-pm/concert/18727582",
+      "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-ii-2027-03-09-8-pm/concert/18727586",
       "offers": [
         {
           "src": "SeatGeek",
-          "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-eagles-club-2027-03-09-8-pm/concert/18727582"
+          "url": "https://seatgeek.com/beast-in-black-tickets/milwaukee-wisconsin-the-rave-ii-2027-03-09-8-pm/concert/18727586"
         },
         {
           "src": "Ticketmaster",
@@ -9113,6 +9129,30 @@
     },
     {
       "date": "2027-04-20",
+      "time": "18:00",
+      "title": "The Exploited",
+      "support": null,
+      "venue": "X-Ray Arcade",
+      "hood": "Cudahy",
+      "genre": "rock",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/the-exploited-tickets/cudahy-wisconsin-x-ray-arcade-2027-04-20-6-pm/concert/19131943",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/the-exploited-tickets/cudahy-wisconsin-x-ray-arcade-2027-04-20-6-pm/concert/19131943"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/75/57/177557c9-ef05-f770-59ab-9d64764c686b/mzaf_16080349717620913050.plus.aac.p.m4a",
+        "track": "Sex & Violence",
+        "artist": "The Exploited",
+        "kind": "Rock"
+      },
+      "slug": "the-exploited-2027-04-20"
+    },
+    {
+      "date": "2027-04-20",
       "time": "19:00",
       "title": "The Interrupters",
       "support": null,
@@ -9661,6 +9701,57 @@
         "kind": "Alternative"
       },
       "slug": "sam-fender-2027-04-27"
+    },
+    {
+      "date": "2027-04-28",
+      "time": "13:30",
+      "title": "Somewhere",
+      "support": null,
+      "venue": "Milwaukee Repertory Theater",
+      "hood": "Milwaukee",
+      "genre": "other",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-28-1-30-pm/concert/18910653",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/somewhere-tickets/milwaukee-wisconsin-milwaukee-repertory-theater-2027-04-28-1-30-pm/concert/18910653"
+        }
+      ],
+      "times": [
+        "13:30",
+        "19:30"
+      ],
+      "slug": "somewhere-2027-04-28"
+    },
+    {
+      "img": "https://s1.ticketm.net/dam/a/fe6/c8162101-855b-4e55-98e5-549f77bb1fe6_RETINA_PORTRAIT_16_9.jpg",
+      "date": "2027-04-28",
+      "time": "20:00",
+      "title": "Tori Kelly",
+      "support": "HILLARI",
+      "venue": "Pabst Theater",
+      "hood": "Downtown",
+      "genre": "pop",
+      "ticketer": "SeatGeek",
+      "url": "https://seatgeek.com/tori-kelly-tickets/milwaukee-wisconsin-pabst-theater-2027-04-28-7-pm/concert/18778953",
+      "offers": [
+        {
+          "src": "SeatGeek",
+          "url": "https://seatgeek.com/tori-kelly-tickets/milwaukee-wisconsin-pabst-theater-2027-04-28-7-pm/concert/18778953"
+        },
+        {
+          "src": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4u3"
+        }
+      ],
+      "preview": {
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/c5/d5/6bc5d53c-8244-9c16-0ae4-0630b4905b1f/mzaf_15015676292922842468.plus.aac.p.m4a",
+        "track": "Don't You Worry 'Bout a Thing",
+        "artist": "Tori Kelly",
+        "kind": "Soundtrack"
+      },
+      "slug": "tori-kelly-2027-04-28"
     },
     {
       "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191450474%2F285524009645%2F1%2Foriginal.20260819-184150?crop=focalpoint&fit=crop&w=640&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=82f1104e65141a94a210e3d8b32b1338",
